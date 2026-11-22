@@ -13,7 +13,7 @@
 P-01.02 · Hexahedron (Cube)
 ===========================
 
-*Exahedron · Field: :math:`\mathbb{Z}` · Symmetry: :math:`O_h` (order 48) · Convex · Euclid Elements XIII.15*
+*Exahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Euclid Elements XIII.15*
 
 .. epigraph::
 

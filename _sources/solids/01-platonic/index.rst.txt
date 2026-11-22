@@ -206,11 +206,11 @@ Polar Duality and Symmetry Groups
 
 The five Platonic solids partition into three reflexive duality pairs governed by finite subgroups of :math:`O(3)`:
 
-1. **Self-Duality (:math:`T_d` Symmetry, Order 24)**:
+1. **Self-Duality** (:math:`T_d` Symmetry, Order 24):
    The **Tetrahedron** is self-dual (:math:`\{3, 3\}^* = \{3, 3\}`). Connecting the four face centroids yields an inverted regular tetrahedron of edge quadrance :math:`Q = 8/9`.
-2. **Cubic Duality (:math:`O_h` Symmetry, Order 48)**:
+2. **Cubic Duality** (:math:`O_h` Symmetry, Order 48):
    The **Hexahedron (Cube)** :math:`\{4, 3\}` and the **Octahedron** :math:`\{3, 4\}` are polar duals. The six face centroids of the cube form the vertices of an inscribed regular octahedron, and the eight face centroids of an octahedron form the vertices of an inscribed cube.
-3. **Icosahedral Duality (:math:`I_h` Symmetry, Order 120)**:
+3. **Icosahedral Duality** (:math:`I_h` Symmetry, Order 120):
    The **Icosahedron** :math:`\{3, 5\}` and the **Dodecahedron** :math:`\{5, 3\}` are polar duals. The twelve face centroids of the dodecahedron form a regular icosahedron, and the twenty face centroids of the icosahedron form a regular dodecahedron. Both solids share the exact same inquadrance-to-circumquadrance ratio:
 
    .. math::

@@ -58,7 +58,7 @@ where :math:`\phi = \frac{1 + \sqrt{5}}{2}` satisfies :math:`\phi^2 = \phi + 1`.
    :align: center
    :alt: Three Mutually Orthogonal Golden Rectangles in the Icosahedron
 
-   *The three mutually perpendicular golden rectangles :math:`R_{YZ}`, :math:`R_{ZX}`, and :math:`R_{XY}` spanning the twelve vertices of the regular icosahedron.*
+   *The three mutually perpendicular golden rectangles* :math:`R_{YZ}`, :math:`R_{ZX}`, *and* :math:`R_{XY}` *spanning the twelve vertices of the regular icosahedron.*
 
 Pairwise Orthogonality of Normal Vectors
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -127,14 +127,14 @@ When the regular icosahedron is sliced along the principal symmetry plane :math:
    :align: center
    :alt: Icosahedron Principal Meridian Section
 
-   *The 2D principal meridian section (:math:`X = 0`) showing the :math:`2 \times 2\phi` golden rectangle :math:`ABCD`, the equatorial axis :math:`EF`, and the golden meridian hexagon.*
+   *The 2D principal meridian section* (:math:`X = 0`) *showing the* :math:`2 \times 2\phi` *golden rectangle* :math:`ABCD`, *the equatorial axis* :math:`EF`, *and the golden meridian hexagon.*
 
 Kepler–Pacioli Meridian Construction
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In the :math:`(Y, Z)` coordinate plane:
 
-- **Vertices of :math:`R_{YZ}`**:
+- **Vertices of** :math:`R_{YZ}`:
   :math:`A = (1, \phi)`, :math:`B = (-1, \phi)`, :math:`C = (-1, -\phi)`, :math:`D = (1, -\phi)`.
 - **Equatorial Crossings**:
   The four icosahedral edges connecting :math:`R_{ZX}` and :math:`R_{XY}` intersect the plane :math:`X = 0` at the two equatorial points :math:`E = (-\phi, 0)` and :math:`F = (\phi, 0)`.

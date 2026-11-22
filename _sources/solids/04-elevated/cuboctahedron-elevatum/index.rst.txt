@@ -13,7 +13,7 @@
 P-04.06 · Cuboctahedron Elevatum
 ================================
 
-*Exahedron Abscisum Elevatum · Field: :math:`\mathbb{Q}` · Symmetry: O_h (order 48) · Non-Convex*
+*Exahedron Abscisum Elevatum · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`O_h` *(order 48) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Cuboctahedron </solids/02-archimedean/cuboctahedron/index>`
    * - **Symmetry Group**
-     - O_h (order 48)
+     - :math:`O_h` (order 48)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci**, De Divina Proportione (1509), Tabulae XIII–XIIII
 

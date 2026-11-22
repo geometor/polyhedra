@@ -13,7 +13,7 @@
 P-04.04 · Icosahedron Elevatum
 ==============================
 
-*Icosahedron Elevatum · Field: :math:`\mathbb{Q}(\phi, \sqrt{2})` · Symmetry: I_h (order 120) · Non-Convex*
+*Icosahedron Elevatum · Field:* :math:`\mathbb{Q}(\phi, \sqrt{2})` *· Symmetry:* :math:`I_h` *(order 120) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Icosahedron </solids/01-platonic/icosahedron/index>` · Dual: :doc:`Truncated Dodecahedron </solids/02-archimedean/truncated-dodecahedron/index>`
    * - **Symmetry Group**
-     - I_h (order 120)
+     - :math:`I_h` (order 120)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci**, De Divina Proportione (1509), Tabulae XXV–XXVI
 

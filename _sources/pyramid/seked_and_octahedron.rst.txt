@@ -155,7 +155,7 @@ The spread between the planes of adjacent faces is:
 
      s_{\text{adj}} = \frac{\phi^2 + 2\phi}{\phi^4} = \frac{\phi + 2}{\phi^3} = \frac{\phi + 2}{2\phi + 1} = 3\phi - 4 \approx 0.854101966
 
-  *An exact linear expression in :math:`\mathbb{Q}(\phi)`!*
+  *An exact linear expression in* :math:`\mathbb{Q}(\phi)`!
 
 - **Seked 14:11 Pyramid** (:math:`h^2 = 196/121`):
 
@@ -217,7 +217,7 @@ The papercraft net of the square pyramid consists of a central square base surro
    :align: center
    :alt: Unfolded 2D Papercraft Net of the Kepler Golden Pyramid
 
-   *Unfolded 2D star net layout of the Kepler Golden Pyramid: central :math:`2 \times 2` square base (Face 1) unfolded along dashed interior hinge lines to four golden-apothem isosceles faces (:math:`s = \phi`, Faces 2–5).*
+   *Unfolded 2D star net layout of the Kepler Golden Pyramid: central* :math:`2 \times 2` *square base (Face 1) unfolded along dashed interior hinge lines to four golden-apothem isosceles faces* (:math:`s = \phi`, *Faces 2–5).*
 
 In the Kepler net:
 
@@ -247,7 +247,7 @@ hollows out the square base and four lateral triangular faces, converting the so
 
      \chi = V - E + F = 2 - 2g \implies g = 1 - \frac{\chi}{2}
 
-  With :math:`\chi = -6`, the vacuated pyramid is a manifold of **genus :math:`g = 4`** (four through-holes linking the five portals).
+  With :math:`\chi = -6`, the vacuated pyramid is a manifold of **genus** :math:`g = 4` (four through-holes linking the five portals).
 
 The Golden Square Bipyramid vs. The Regular Octahedron
 ------------------------------------------------------
@@ -258,7 +258,7 @@ Reflecting the Kepler Golden Pyramid across its square base :math:`z = 0` produc
    :align: center
    :alt: 3D Kepler Golden Square Bipyramid Projection
 
-   *The 3D Kepler Golden Square Bipyramid with equatorial square :math:`z = 0` and vertical meridian lozenge highlighted in luminous gold.*
+   *The 3D Kepler Golden Square Bipyramid with equatorial square* :math:`z = 0` *and vertical meridian lozenge highlighted in luminous gold.*
 
 The Golden Square Bipyramid has:
 
@@ -279,13 +279,13 @@ Both solids share the octahedroid combinatorial graph :math:`K_{2,2,2}` (6 verti
    * - Geometric Parameter
      - Regular Octahedron :math:`\{3, 4\}`
      - Golden Square Bipyramid
-   * - **Apex Height :math:`h`**
+   * - **Apex Height** :math:`h`
      - :math:`\sqrt{2} \approx 1.41421`
      - :math:`\sqrt{\phi} \approx 1.27202`
    * - **Face Geometry**
      - Equilateral triangles (:math:`2 \times 2 \times 2`)
      - Isosceles triangles (:math:`2 \times \sqrt{\phi+2} \times \sqrt{\phi+2}`)
-   * - **Face Apothem :math:`s`**
+   * - **Face Apothem** :math:`s`
      - :math:`\sqrt{3} \approx 1.73205`
      - :math:`\phi \approx 1.61803`
    * - **Face Area**
@@ -294,7 +294,7 @@ Both solids share the octahedroid combinatorial graph :math:`K_{2,2,2}` (6 verti
    * - **Total Surface Area**
      - :math:`8\sqrt{3} \approx 13.85641`
      - :math:`8\phi \approx 12.94427`
-   * - **Volume :math:`V`**
+   * - **Volume** :math:`V`
      - :math:`\frac{8\sqrt{2}}{3} \approx 3.77124`
      - :math:`\frac{8\sqrt{\phi}}{3} \approx 3.39205`
    * - **Symmetry Group**

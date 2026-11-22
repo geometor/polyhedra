@@ -13,7 +13,7 @@
 P-02.08 · Truncated Dodecahedron
 ===================================
 
-*Dodecahedron Abscisum Decagonale · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: :math:`I_h` (order 120) · Convex · Archimedes / Piero*
+*Dodecahedron Abscisum Decagonale · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Archimedes / Piero*
 
 .. epigraph::
 

@@ -13,7 +13,7 @@
 P-04.03 · Stella Octangula (Octahedron Elevatum)
 ================================================
 
-*Octahedron Elevatum · Field: :math:`\mathbb{Z}` · Symmetry: O_h (order 48) · Non-Convex*
+*Octahedron Elevatum · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Octahedron </solids/01-platonic/octahedron/index>` · Self-dual compound
    * - **Symmetry Group**
-     - O_h (order 48)
+     - :math:`O_h` (order 48)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci** (1509), Tabulae XIX–XX; Kepler, Harmonices Mundi (1619)
 

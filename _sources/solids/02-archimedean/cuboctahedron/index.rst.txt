@@ -13,7 +13,7 @@
 P-02.02 · Cuboctahedron
 ===========================
 
-*Exahedron Abscisum · Field: :math:`\mathbb{Q}` · Symmetry: :math:`O_h` (order 48) · Convex · Archimedes of Syracuse*
+*Exahedron Abscisum · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Archimedes of Syracuse*
 
 .. epigraph::
 

@@ -38,9 +38,9 @@ In constructive geometry, the elevation operator :math:`\operatorname{elevate}(S
 
 where :math:`r_k = \frac{s}{2 \sin(\pi/k)}` is the circumradius of the regular :math:`k`-gon. For the regular faces encountered in Platonic and Archimedean solids:
 
-- **Triangular Faces (:math:`k=3`)**: :math:`r_3 = \frac{s}{\sqrt{3}} \implies h_3 = s \sqrt{1 - \frac{1}{3}} = s \frac{\sqrt{6}}{3}`
-- **Square Faces (:math:`k=4`)**: :math:`r_4 = \frac{s}{\sqrt{2}} \implies h_4 = s \sqrt{1 - \frac{1}{2}} = s \frac{\sqrt{2}}{2}`
-- **Pentagonal Faces (:math:`k=5`)**: :math:`r_5 = \frac{s}{\sqrt{5 - \sqrt{5}}} \implies h_5 = s \sqrt{\frac{5 - \sqrt{5}}{10}}`
+- **Triangular Faces** (:math:`k=3`): :math:`r_3 = \frac{s}{\sqrt{3}} \implies h_3 = s \sqrt{1 - \frac{1}{3}} = s \frac{\sqrt{6}}{3}`
+- **Square Faces** (:math:`k=4`): :math:`r_4 = \frac{s}{\sqrt{2}} \implies h_4 = s \sqrt{1 - \frac{1}{2}} = s \frac{\sqrt{2}}{2}`
+- **Pentagonal Faces** (:math:`k=5`): :math:`r_5 = \frac{s}{\sqrt{5 - \sqrt{5}}} \implies h_5 = s \sqrt{\frac{5 - \sqrt{5}}{10}}`
 
 Radical Cancellation & Algebraic Collapse (:math:`\mathbb{Z}` and :math:`\mathbb{Q}`)
 -------------------------------------------------------------------------------------

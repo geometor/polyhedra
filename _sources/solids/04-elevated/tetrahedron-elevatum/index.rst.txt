@@ -13,7 +13,7 @@
 P-04.01 · Tetrahedron Elevatum
 ==============================
 
-*Tetrahedron Elevatum · Field: :math:`\mathbb{Q}` · Symmetry: T_d (order 24) · Non-Convex*
+*Tetrahedron Elevatum · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`T_d` *(order 24) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Tetrahedron </solids/01-platonic/tetrahedron/index>` · Dual: :doc:`Truncated Tetrahedron </solids/02-archimedean/truncated-tetrahedron/index>`
    * - **Symmetry Group**
-     - T_d (order 24)
+     - :math:`T_d` (order 24)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci**, De Divina Proportione (1509), Tabulae V–VI
 

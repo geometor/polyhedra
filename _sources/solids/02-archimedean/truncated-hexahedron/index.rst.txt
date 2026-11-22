@@ -13,7 +13,7 @@
 P-02.03 · Truncated Hexahedron
 =================================
 
-*Exahedron Abscisum Octogonale · Field: :math:`\mathbb{Q}(\sqrt{2})` · Symmetry: :math:`O_h` (order 48) · Convex · Archimedes / Kepler*
+*Exahedron Abscisum Octogonale · Field:* :math:`\mathbb{Q}(\sqrt{2})` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Archimedes / Kepler*
 
 .. epigraph::
 

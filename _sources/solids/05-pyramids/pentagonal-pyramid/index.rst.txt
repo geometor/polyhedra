@@ -13,7 +13,7 @@
 P-05.04 · Regular Pentagonal Pyramid (Johnson J2)
 =================================================
 
-*Pyramis Laterata Penthagona (Johnson J2) · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: C_{5v} (order 10) · Convex*
+*Pyramis Laterata Penthagona (Johnson J2) · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`C_{5v}` *(order 10) · Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Parent: :doc:`Regular Icosahedron </solids/01-platonic/icosahedron/index>` (severed cap)
    * - **Symmetry Group**
-     - C_{5v} (order 10)
+     - :math:`C_{5v}` (order 10)
    * - **Historical Literature**
      - **Euclid**, Elements XIII.16; **Luca Pacioli** & **Leonardo da Vinci** (1509), Tabulae LI–LII; **Norman Johnson** (1966, J2)
 

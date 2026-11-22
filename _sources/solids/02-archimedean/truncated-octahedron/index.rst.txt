@@ -13,7 +13,7 @@
 P-02.04 · Truncated Octahedron
 =================================
 
-*Octahedron Abscisum · Field: :math:`\mathbb{Q}` · Symmetry: :math:`O_h` (order 48) · Convex · Archimedes of Syracuse*
+*Octahedron Abscisum · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Archimedes of Syracuse*
 
 .. epigraph::
 

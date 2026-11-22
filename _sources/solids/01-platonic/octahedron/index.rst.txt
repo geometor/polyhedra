@@ -13,7 +13,7 @@
 P-01.03 · Octahedron
 ====================
 
-*Octahedron · Field: :math:`\mathbb{Z}` · Symmetry: :math:`O_h` (order 48) · Convex · Euclid Elements XIII.14*
+*Octahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Euclid Elements XIII.14*
 
 .. epigraph::
 

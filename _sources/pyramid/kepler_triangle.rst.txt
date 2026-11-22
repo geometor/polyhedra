@@ -93,7 +93,7 @@ The Kepler triangle is strictly constructible with classical Euclidean straighte
    :align: center
    :alt: 2D Euclidean Construction of the Kepler Right Triangle
 
-   *Euclidean straightedge-and-compass construction of the Kepler Right Triangle: unit circle, golden swing circle :math:`c_{EN}` (Euclid II.11), Thales mean semicircle on :math:`WP` (Euclid VI.13), and altitude golden division on hypotenuse :math:`AB`.*
+   *Euclidean straightedge-and-compass construction of the Kepler Right Triangle: unit circle, golden swing circle* :math:`c_{EN}` *(Euclid II.11), Thales mean semicircle on* :math:`WP` *(Euclid VI.13), and altitude golden division on hypotenuse* :math:`AB`.
 
 The formal construction steps proceed as follows:
 
@@ -113,7 +113,7 @@ The formal construction steps proceed as follows:
 
       x_P = \frac{1}{2} + \frac{\sqrt{5}}{2} = \phi \implies P(\phi, 0)
 
-3. **Baseline Segment :math:`WP` of Length :math:`\phi^2`**:
+3. **Baseline Segment** :math:`WP` **of Length** :math:`\phi^2`:
    The segment :math:`WP` spans from :math:`W(-1, 0)` to :math:`P(\phi, 0)`. Its total length is:
 
    .. math::
@@ -135,7 +135,7 @@ The formal construction steps proceed as follows:
 
    Circle :math:`c(K, P)` intersects the positive vertical axis at vertex :math:`B(0, \sqrt{\phi})`.
 
-5. **The Kepler Triangle :math:`\triangle OAB`**:
+5. **The Kepler Triangle** :math:`\triangle OAB`:
    Connecting :math:`O(0, 0)`, :math:`A(1, 0)`, and :math:`B(0, \sqrt{\phi})` forms the right triangle :math:`\triangle OAB` with:
 
    .. math::

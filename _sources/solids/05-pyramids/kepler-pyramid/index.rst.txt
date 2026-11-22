@@ -13,7 +13,7 @@
 P-05.01 · Kepler Golden Pyramid
 ===============================
 
-*Pyramis Aurea Kepleriana · Field: :math:`\mathbb{Q}(\sqrt{\phi})` · Symmetry: C_{4v} (order 8) · Convex*
+*Pyramis Aurea Kepleriana · Field:* :math:`\mathbb{Q}(\sqrt{\phi})` *· Symmetry:* :math:`C_{4v}` *(order 8) · Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Double Pyramid: :doc:`Golden Square Bipyramid </solids/05-pyramids/golden-bipyramid/index>`
    * - **Symmetry Group**
-     - C_{4v} (order 8)
+     - :math:`C_{4v}` (order 8)
    * - **Historical Literature**
      - **Johannes Kepler**, Epistola ad Mästlinum (1597); **Herodotus**, Histories II.124
 

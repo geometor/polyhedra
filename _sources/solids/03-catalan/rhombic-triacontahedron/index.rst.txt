@@ -13,7 +13,7 @@
 P-03.02 · Rhombic Triacontahedron
 =================================
 
-*Triacontahedron Rhombicum · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: I_h (order 120) · Convex*
+*Triacontahedron Rhombicum · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - :doc:`Icosidodecahedron </solids/02-archimedean/icosidodecahedron/index>`
    * - **Symmetry Group**
-     - I_h (order 120)
+     - :math:`I_h` (order 120)
    * - **Historical Literature**
      - **Johannes Kepler**, Harmonices Mundi (1619), Lib. II; **Eugène Catalan** (1865)
 

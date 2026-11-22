@@ -13,7 +13,7 @@
 P-04.05 · Dodecahedron Elevatum
 ===============================
 
-*Dodecahedron Elevatum · Field: :math:`\mathbb{Q}(\sqrt{5 - \sqrt{5}})` · Symmetry: I_h (order 120) · Non-Convex*
+*Dodecahedron Elevatum · Field:* :math:`\mathbb{Q}(\sqrt{5 - \sqrt{5}})` *· Symmetry:* :math:`I_h` *(order 120) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Dodecahedron </solids/01-platonic/dodecahedron/index>` · Dual: :doc:`Truncated Icosahedron </solids/02-archimedean/truncated-icosahedron/index>`
    * - **Symmetry Group**
-     - I_h (order 120)
+     - :math:`I_h` (order 120)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci**, De Divina Proportione (1509), Tabulae XXXI–XXXII
 

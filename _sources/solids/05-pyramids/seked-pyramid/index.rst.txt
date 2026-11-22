@@ -13,7 +13,7 @@
 P-05.02 · Seked 14:11 Pyramid
 =============================
 
-*Pyramis Aegyptia Seked · Field: :math:`\mathbb{Q}` · Symmetry: C_{4v} (order 8) · Convex*
+*Pyramis Aegyptia Seked · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`C_{4v}` *(order 8) · Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Architectural Profile of Khufu Great Pyramid
    * - **Symmetry Group**
-     - C_{4v} (order 8)
+     - :math:`C_{4v}` (order 8)
    * - **Historical Literature**
      - Rhind Mathematical Papyrus (c. 1550 BCE), Problem 56; Khufu Pyramid survey
 

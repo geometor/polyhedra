@@ -13,7 +13,7 @@
 P-01.04 · Icosahedron
 =====================
 
-*Icosahedron · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: :math:`I_h` (order 120) · Convex · Euclid Elements XIII.16*
+*Icosahedron · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Euclid Elements XIII.16*
 
 .. epigraph::
 

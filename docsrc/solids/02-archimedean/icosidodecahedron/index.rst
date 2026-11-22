@@ -13,7 +13,7 @@
 P-02.06 · Icosidodecahedron
 ==============================
 
-*Dodecahedron Abscisum · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: :math:`I_h` (order 120) · Convex · Archimedes of Syracuse*
+*Dodecahedron Abscisum · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Archimedes of Syracuse*
 
 .. epigraph::
 

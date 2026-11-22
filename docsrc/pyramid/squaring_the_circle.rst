@@ -114,7 +114,7 @@ Substituting :math:`h/a = 14/11` into the perimeter quadrature condition :math:`
 
    2 \pi_{\text{seked}} \left(\frac{14}{11}\right) = 8 \iff \pi_{\text{seked}} = \frac{8 \times 11}{2 \times 14} = \frac{44}{14} = \frac{22}{7} \approx 3.142857142857143
 
-This is none other than **Archimedes' upper rational bound for :math:`\pi`** (*Measurement of a Circle*, Prop. 3, c. 250 BCE)!
+This is none other than **Archimedes' upper rational bound for** :math:`\pi` (*Measurement of a Circle*, Prop. 3, c. 250 BCE)!
 
 The discrepancy with true :math:`\pi` is:
 
@@ -122,7 +122,7 @@ The discrepancy with true :math:`\pi` is:
 
    \Delta \pi = \frac{22}{7} - \pi \approx +0.001264489 \qquad (+0.0402\%)
 
-With :math:`\pi = 22/7`, the perimeter quadrature of the Egyptian pyramid is **100% exact over :math:`\mathbb{Q}`**:
+With :math:`\pi = 22/7`, the perimeter quadrature of the Egyptian pyramid is **100% exact over** :math:`\mathbb{Q}`:
 
 .. math::
 
@@ -138,7 +138,7 @@ In 1882, German mathematician **Ferdinand von Lindemann** resolved the ancient q
 1. **Lindemann–Weierstrass Theorem**:
    If :math:`\alpha_1, \dots, \alpha_n` are distinct algebraic numbers, then :math:`e^{\alpha_1}, \dots, e^{\alpha_n}` are linearly independent over the algebraic numbers.
 
-2. Since :math:`e^{i\pi} + 1 = 0` (Euler's identity), if :math:`\pi` were algebraic, :math:`i\pi` would be algebraic, and :math:`e^{i\pi} = -1` could not be algebraic, a contradiction. Hence, **:math:`\pi` is transcendental**.
+2. Since :math:`e^{i\pi} + 1 = 0` (Euler's identity), if :math:`\pi` were algebraic, :math:`i\pi` would be algebraic, and :math:`e^{i\pi} = -1` could not be algebraic, a contradiction. Hence, :math:`\pi` **is transcendental**.
 
 3. By Wantzel's theorem (1837), any point constructible by Euclidean compass and straightedge must have coordinates in a tower of quadratic field extensions over :math:`\mathbb{Q}`. Constructible numbers are necessarily algebraic.
 
@@ -192,7 +192,7 @@ The perimeter quadrature of the Great Pyramid gives rise to the celebrated **Ear
    :align: center
    :alt: 2D Earth-Moon Cosmogram and Great Pyramid Circle Squaring
 
-   *The 2D Earth–Moon Cosmogram: square base of side :math:`2` (perimeter :math:`8`), meridian triangle of apex :math:`S(0, \sqrt{\phi})`, inscribed Earth circle (:math:`r_E = 1`), and tangent Moon circle (:math:`r_M = \sqrt{\phi} - 1 \approx 3/11`).*
+   *The 2D Earth–Moon Cosmogram: square base of side* :math:`2` *(perimeter* :math:`8`), *meridian triangle of apex* :math:`S(0, \sqrt{\phi})`, *inscribed Earth circle* (:math:`r_E = 1`), *and tangent Moon circle* (:math:`r_M = \sqrt{\phi} - 1 \approx 3/11`).
 
 The model, constructed in ``geometor.polyhedra.pyramid.build_pyramid_squaring_circle_model``, comprises:
 
@@ -225,13 +225,13 @@ Geophysical Fidelity: The 3/11 Terrestrial-Lunar Ratio
 
 Evaluating the ratio of the Moon's radius to the Earth's radius across the geometric models reveals an uncanny correspondence with actual astronomical measurements:
 
-1. **In the Egyptian Seked Model (:math:`h = 14/11`)**:
+1. **In the Egyptian Seked Model** (:math:`h = 14/11`):
 
    .. math::
 
       r_M = \frac{14}{11} - 1 = \frac{3}{11} \implies \frac{r_M}{r_E} = \frac{3}{11} = 0.272727...
 
-2. **In the Kepler Golden Model (:math:`h = \sqrt{\phi}`)**:
+2. **In the Kepler Golden Model** (:math:`h = \sqrt{\phi}`):
 
    .. math::
 

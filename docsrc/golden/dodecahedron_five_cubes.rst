@@ -12,7 +12,7 @@
 Five Inscribed Cubes in the Dodecahedron
 =========================================
 
-*Euclid XIII.17 Roof Construction, the Sixty Pentagonal Diagonals, and the :math:`A_5` Orbit*
+*Euclid XIII.17 Roof Construction, the Sixty Pentagonal Diagonals, and the* :math:`A_5` *Orbit*
 
 .. epigraph::
 
@@ -44,7 +44,7 @@ In Proposition 17 of Book XIII, Euclid provides an extraordinary constructive pr
    :align: center
    :alt: Compound of Inscribed Cubes in the Dodecahedron
 
-   *The canonical regular dodecahedron with translucent golden faces highlighting an inscribed regular cube :math:`(\pm 1, \pm 1, \pm 1)`.*
+   *The canonical regular dodecahedron with translucent golden faces highlighting an inscribed regular cube* :math:`(\pm 1, \pm 1, \pm 1)`.
 
 Take a regular cube of edge length :math:`2` (:math:`Q_{\text{cube}} = 4`), centered at the origin with eight vertices:
 
@@ -131,7 +131,7 @@ Every edge of an inscribed regular cube connects two non-adjacent vertices of a 
    :align: center
    :alt: Regular Pentagon and Pentagram Golden Sections
 
-   *The regular pentagon and pentagram cross-section showing diagonals cutting one another in extreme and mean ratio (:math:`\phi^2`).*
+   *The regular pentagon and pentagram cross-section showing diagonals cutting one another in extreme and mean ratio* (:math:`\phi^2`).
 
 Partition of Diagonals
 ~~~~~~~~~~~~~~~~~~~~~~

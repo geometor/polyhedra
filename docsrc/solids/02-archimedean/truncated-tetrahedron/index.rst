@@ -13,7 +13,7 @@
 P-02.01 · Truncated Tetrahedron
 ==================================
 
-*Tetrahedron Abscisum · Field: :math:`\mathbb{Q}` · Symmetry: :math:`T_d` (order 24) · Convex · Archimedes of Syracuse*
+*Tetrahedron Abscisum · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`T_d` *(order 24) · Convex · Archimedes of Syracuse*
 
 .. epigraph::
 

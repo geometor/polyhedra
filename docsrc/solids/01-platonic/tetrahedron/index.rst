@@ -13,7 +13,7 @@
 P-01.01 · Tetrahedron
 =====================
 
-*Tetrahedron · Field: :math:`\mathbb{Z}` · Symmetry: :math:`T_d` (order 24) · Convex · Euclid Elements XIII.13*
+*Tetrahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`T_d` *(order 24) · Convex · Euclid Elements XIII.13*
 
 .. epigraph::
 

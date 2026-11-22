@@ -54,7 +54,7 @@ The edge quadrance of this octahedron is:
    :align: center
    :alt: Octahedron to Icosahedron Golden Inscription
 
-   *The :math:`\phi^2`-scaled octahedron with translucent golden faces highlighting the inscribed regular icosahedron.*
+   *The* :math:`\phi^2`\ *-scaled octahedron with translucent golden faces highlighting the inscribed regular icosahedron.*
 
 Golden Division of Directed Edges
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -130,16 +130,16 @@ Let :math:`\tau \in (0, 1)` parameterize the position of the division point on e
 
 As :math:`\tau` varies, the twelve points :math:`P(\tau)` trace a continuous 1-parameter family of polyhedra:
 
-- **At :math:`\tau = 1/2` (Midpoint Rectification)**:
+- **At** :math:`\tau = 1/2` (**Midpoint Rectification**):
   The division points are the exact midpoints of the octahedral edges. Connecting adjacent midpoints yields the **Cuboctahedron** :math:`\{3, 4, 3, 4\}`, a semi-regular Archimedean solid with 12 vertices, 8 equilateral triangular faces, and 6 square faces.
 
-- **At :math:`1/2 < \tau < \phi^{-1}` (Snubbing & Twisting)**:
+- **At** :math:`1/2 < \tau < \phi^{-1}` (**Snubbing & Twisting**):
   Each of the 6 square faces of the cuboctahedron buckles along a diagonal, splitting into two triangles. The 8 triangular faces rotate about their face normals.
 
-- **At :math:`\tau = \phi^{-1} = \phi - 1 \approx 0.618034` (The Golden Section)**:
+- **At** :math:`\tau = \phi^{-1} = \phi - 1 \approx 0.618034` (**The Golden Section**):
   The buckled squares degenerate into pairs of coplanar equilateral triangles, yielding exactly :math:`8 + 2 \times 6 = 20` congruent equilateral triangles. All 30 edges attain equal length :math:`2` (:math:`Q = 4`), crystallizing into the Platonic **Regular Icosahedron** :math:`\{3, 5\}`.
 
-- **At :math:`\tau = 1`**:
+- **At** :math:`\tau = 1`:
   The division points collapse into the six original vertices of the octahedron.
 
 This remarkable kinematic transformation demonstrates that the regular icosahedron is the unique twisted, chiral equilibrium of the regular octahedron governed by the divine proportion.

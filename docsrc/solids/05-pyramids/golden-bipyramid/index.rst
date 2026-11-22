@@ -13,7 +13,7 @@
 P-05.03 · Golden Square Bipyramid
 =================================
 
-*Bipyramis Aurea · Field: :math:`\mathbb{Q}(\sqrt{\phi})` · Symmetry: D_{4h} (order 16) · Convex*
+*Bipyramis Aurea · Field:* :math:`\mathbb{Q}(\sqrt{\phi})` *· Symmetry:* :math:`D_{4h}` *(order 16) · Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Half-Pyramid: :doc:`Kepler Golden Pyramid </solids/05-pyramids/kepler-pyramid/index>`
    * - **Symmetry Group**
-     - D_{4h} (order 16)
+     - :math:`D_{4h}` (order 16)
    * - **Historical Literature**
      - **Johannes Kepler** (1597); GEOMETOR Golden Pyramid Canon
 

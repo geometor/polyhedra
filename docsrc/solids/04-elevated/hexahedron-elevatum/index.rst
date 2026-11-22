@@ -13,7 +13,7 @@
 P-04.02 · Hexahedron Elevatum
 =============================
 
-*Exahedron Elevatum · Field: :math:`\mathbb{Q}(\sqrt{2})` · Symmetry: O_h (order 48) · Non-Convex*
+*Exahedron Elevatum · Field:* :math:`\mathbb{Q}(\sqrt{2})` *· Symmetry:* :math:`O_h` *(order 48) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Hexahedron (Cube) </solids/01-platonic/hexahedron/index>` · Dual: :doc:`Truncated Octahedron </solids/02-archimedean/truncated-octahedron/index>`
    * - **Symmetry Group**
-     - O_h (order 48)
+     - :math:`O_h` (order 48)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci**, De Divina Proportione (1509), Tabulae XI–XII
 

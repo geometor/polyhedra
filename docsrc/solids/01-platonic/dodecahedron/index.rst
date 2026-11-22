@@ -13,7 +13,7 @@
 P-01.05 · Dodecahedron
 ======================
 
-*Dodecahedron · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: :math:`I_h` (order 120) · Convex · Euclid Elements XIII.17*
+*Dodecahedron · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Euclid Elements XIII.17*
 
 .. epigraph::
 

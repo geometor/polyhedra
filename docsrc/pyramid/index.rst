@@ -152,13 +152,13 @@ The 3D solid manifold of the Kepler Pyramid is rendered below in two Renaissance
    :align: center
    :alt: Kepler Golden Pyramid 3D Elemental Projection
 
-   *The 3D Kepler Golden Pyramid with internal meridian right triangle :math:`(0, 0, -h/4) \to (1, 0, -h/4) \to (0, 0, 3h/4)` rendered in luminous gold.*
+   *The 3D Kepler Golden Pyramid with internal meridian right triangle* :math:`(0, 0, -h/4) \to (1, 0, -h/4) \to (0, 0, 3h/4)` *rendered in luminous gold.*
 
 .. figure:: ../_static/svg/pyramid/kepler_pyramid_vacuum.svg
    :align: center
    :alt: Kepler Golden Pyramid Leonardo Vacuum Frame
 
-   *The Leonardo Vacuum Frame of the Kepler Pyramid (Pyramis Quadrata Vacua, genus :math:`g = 4`, aperture :math:`3/4`, shell thickness :math:`7/8`).*
+   *The Leonardo Vacuum Frame of the Kepler Pyramid (Pyramis Quadrata Vacua, genus* :math:`g = 4`, *aperture* :math:`3/4`, *shell thickness* :math:`7/8`).
 
 Structure of the Great Pyramid Codex
 ------------------------------------

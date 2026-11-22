@@ -13,7 +13,7 @@
 P-02.05 · Rhombicuboctahedron
 ===================================
 
-*Vigintisex Basium · Field: :math:`\mathbb{Q}(\sqrt{2})` · Symmetry: :math:`O_h` (order 48) · Convex · Pacioli & Leonardo da Vinci*
+*Vigintisex Basium · Field:* :math:`\mathbb{Q}(\sqrt{2})` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Pacioli & Leonardo da Vinci*
 
 .. epigraph::
 

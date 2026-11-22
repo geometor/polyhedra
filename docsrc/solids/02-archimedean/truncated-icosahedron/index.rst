@@ -13,7 +13,7 @@
 P-02.07 · Truncated Icosahedron
 ==================================
 
-*Icosahedron Abscisum · Field: :math:`\mathbb{Q}(\phi)` · Symmetry: :math:`I_h` (order 120) · Convex · Archimedes / Pacioli*
+*Icosahedron Abscisum · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Archimedes / Pacioli*
 
 .. epigraph::
 

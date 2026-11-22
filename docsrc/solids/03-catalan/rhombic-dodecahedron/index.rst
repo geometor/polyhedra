@@ -13,7 +13,7 @@
 P-03.01 · Rhombic Dodecahedron
 ==============================
 
-*Dodecahedron Rhombicum · Field: :math:`\mathbb{Q}` · Symmetry: O_h (order 48) · Convex*
+*Dodecahedron Rhombicum · Field:* :math:`\mathbb{Q}` *· Symmetry:* :math:`O_h` *(order 48) · Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - :doc:`Cuboctahedron </solids/02-archimedean/cuboctahedron/index>`
    * - **Symmetry Group**
-     - O_h (order 48)
+     - :math:`O_h` (order 48)
    * - **Historical Literature**
      - **Johannes Kepler**, Strena seu de Nive Sexangula (1611); **Eugène Catalan** (1865)
 

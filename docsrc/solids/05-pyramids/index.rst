@@ -32,15 +32,15 @@ Architectural Profiles and Rational Trigonometry
 
 Unlike general polyhedra, pyramids are oriented manifolds defined by a polygonal base in a reference plane and an apex point at perpendicular altitude :math:`h`. The GEOMETOR architecture formulates their geometry through exact Rational Trigonometry:
 
-- **Base Edge Quadrance (:math:`Q_b`)**: Squared base side length :math:`s^2`.
-- **Slant Edge Quadrance (:math:`Q_e`)**: Squared distance from apex to base vertex :math:`h^2 + r_{\text{base}}^2`.
-- **Slope Spread (:math:`S_{\text{slope}}`)**: The squared sine of the face inclination:
+- **Base Edge Quadrance** (:math:`Q_b`): Squared base side length :math:`s^2`.
+- **Slant Edge Quadrance** (:math:`Q_e`): Squared distance from apex to base vertex :math:`h^2 + r_{\text{base}}^2`.
+- **Slope Spread** (:math:`S_{\text{slope}}`): The squared sine of the face inclination:
 
   .. math::
 
      S_{\text{slope}} = \frac{h^2}{h^2 + b^2}
 
-- **Primary Dihedral Spread (:math:`S_{\text{dihedral}}`)**: The exact spread between adjacent triangular faces meeting at a lateral hip edge.
+- **Primary Dihedral Spread** (:math:`S_{\text{dihedral}}`): The exact spread between adjacent triangular faces meeting at a lateral hip edge.
 
 The Four Canonical Pyramids
 ---------------------------

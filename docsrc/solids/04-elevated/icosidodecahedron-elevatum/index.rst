@@ -13,7 +13,7 @@
 P-04.07 · Icosidodecahedron Elevatum
 ====================================
 
-*Dodecahedron Abscisum Elevatum · Field: :math:`\mathbb{Q}(\sqrt{5 - \sqrt{5}}, \sqrt{2})` · Symmetry: I_h (order 120) · Non-Convex*
+*Dodecahedron Abscisum Elevatum · Field:* :math:`\mathbb{Q}(\sqrt{5 - \sqrt{5}}, \sqrt{2})` *· Symmetry:* :math:`I_h` *(order 120) · Non-Convex*
 
 .. enunciation::
 
@@ -59,7 +59,7 @@ Machine-Verified Symbolic Certificate
    * - **Polar Dual / Parent Solid**
      - Base: :doc:`Icosidodecahedron </solids/02-archimedean/icosidodecahedron/index>`
    * - **Symmetry Group**
-     - I_h (order 120)
+     - :math:`I_h` (order 120)
    * - **Historical Literature**
      - **Luca Pacioli** & **Leonardo da Vinci**, De Divina Proportione (1509), Tabulae XXXIII–XXXIIII
 

@@ -33,7 +33,7 @@ While the divine proportion is famously intrinsic to the icosahedron and dodecah
    :align: center
    :alt: George Odom's Golden Section in the Tetrahedron
 
-   *George Odom's 1983 construction: connecting midpoints :math:`M_1` and :math:`M_2` of an equilateral triangle inscribed in a circle divides the extended chord in extreme and mean ratio.*
+   *George Odom's 1983 construction: connecting midpoints* :math:`M_1` *and* :math:`M_2` *of an equilateral triangle inscribed in a circle divides the extended chord in extreme and mean ratio.*
 
 Axiomatic Formulation
 ---------------------
@@ -73,13 +73,13 @@ Exact Algebraic Proof of the Golden Ratio
 
 Let us compute the exact lengths and quadrances along the chord:
 
-1. **Midpoint Segment :math:`M_1 M_2` (Major Segment)**:
+1. **Midpoint Segment** :math:`M_1 M_2` (**Major Segment**):
 
    .. math::
 
       \text{Length}(M_1 M_2) = \frac{\sqrt{3}}{2} - \left(-\frac{\sqrt{3}}{2}\right) = \sqrt{3} \implies Q(M_1, M_2) = 3
 
-2. **Extension Segment :math:`M_2 G_2` (Minor Segment)**:
+2. **Extension Segment** :math:`M_2 G_2` (**Minor Segment**):
 
    .. math::
 
@@ -91,7 +91,7 @@ Let us compute the exact lengths and quadrances along the chord:
 
       Q(M_2, G_2) = 3\phi^{-2} = 3(2 - \phi)
 
-3. **Total Chord Segment :math:`M_1 G_2`**:
+3. **Total Chord Segment** :math:`M_1 G_2`:
 
    .. math::
 

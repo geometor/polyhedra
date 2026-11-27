@@ -17,11 +17,11 @@ This master comparative ledger catalogs all twenty-six canonical polyhedra model
      - Solid
      - Family
      - Exact Field
-     - $(V, E, F)$
+     - :math:`(V, E, F)`
      - Face Composition
      - Edge Quadrance(s)
      - Dihedral Spread
-     - Vacua $g$
+     - Vacua :math:`g`
      - Leonardo Tabulae
    * - ``P-01.01``
      - :doc:`Tetrahedron </solids/01-platonic/tetrahedron/index>`

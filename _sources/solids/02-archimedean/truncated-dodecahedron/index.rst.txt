@@ -105,13 +105,13 @@ In the GEOMETOR formulation, the 60 vertices of the truncated dodecahedron are g
      - Exact Coordinate Generator
      - Number of Vertices
    * - Orbit A (ridge)
-     - $(0, \pm \phi^{-1}/5, \pm (5\phi-1)/5)$ and cyclic permutations
+     - :math:`(0, \pm \phi^{-1}/5, \pm (5\phi-1)/5)` and cyclic permutations
      - 12 vertices
    * - Orbit B (cube corner cut)
-     - $(\pm 1, \pm (\phi+2)/5, \pm (3\phi-1)/5)$ and cyclic permutations
+     - :math:`(\pm 1, \pm (\phi+2)/5, \pm (3\phi-1)/5)` and cyclic permutations
      - 24 vertices
    * - Orbit C (face boundary)
-     - $(\pm \phi, \pm 2\phi^{-1}/5, \pm (2\phi+1)/5)$ and cyclic permutations
+     - :math:`(\pm \phi, \pm 2\phi^{-1}/5, \pm (2\phi+1)/5)` and cyclic permutations
      - 24 vertices
 
 Every vertex has exact circumquadrance:

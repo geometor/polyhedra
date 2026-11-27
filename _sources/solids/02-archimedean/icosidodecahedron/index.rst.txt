@@ -105,10 +105,10 @@ In the GEOMETOR formulation, the 30 vertices of the icosidodecahedron are the mi
      - Exact Coordinate Generator
      - Orbit Multiplicity
    * - Axial Golden Orbit
-     - $(0, 0, \pm \phi), \; (0, \pm \phi, 0), \; (\pm \phi, 0, 0)$
+     - :math:`(0, 0, \pm \phi), \; (0, \pm \phi, 0), \; (\pm \phi, 0, 0)`
      - 6 vertices
    * - Permuted Golden Orbit
-     - Even cyclic permutations of $(\pm 1/2, \pm \phi/2, \pm (\phi+1)/2)$
+     - Even cyclic permutations of :math:`(\pm 1/2, \pm \phi/2, \pm (\phi+1)/2)`
      - 24 vertices
 
 Every vertex has exact circumquadrance:

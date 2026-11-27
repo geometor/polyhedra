@@ -80,9 +80,9 @@ Comparative Synthesis Ledger
      - Solid
      - Latin Name
      - Field
-     - $V$
-     - $E$
-     - $F$
+     - :math:`V`
+     - :math:`E`
+     - :math:`F`
      - Face Composition
      - Dual Solid
    * - ``P-02.01``

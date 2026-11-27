@@ -104,14 +104,14 @@ In the GEOMETOR formulation, the 24 vertices of the rhombicuboctahedron are gene
    * - Coordinate Family
      - Exact Symbolic Generator
      - Number of Vertices
-   * - Major $x$-axis
-     - $(\pm (1+\sqrt{2}), \pm 1, \pm 1)$
+   * - Major :math:`x`-axis
+     - :math:`(\pm (1+\sqrt{2}), \pm 1, \pm 1)`
      - 8 vertices
-   * - Major $y$-axis
-     - $(\pm 1, \pm (1+\sqrt{2}), \pm 1)$
+   * - Major :math:`y`-axis
+     - :math:`(\pm 1, \pm (1+\sqrt{2}), \pm 1)`
      - 8 vertices
-   * - Major $z$-axis
-     - $(\pm 1, \pm 1, \pm (1+\sqrt{2}))$
+   * - Major :math:`z`-axis
+     - :math:`(\pm 1, \pm 1, \pm (1+\sqrt{2}))`
      - 8 vertices
 
 Every vertex has exact circumquadrance:

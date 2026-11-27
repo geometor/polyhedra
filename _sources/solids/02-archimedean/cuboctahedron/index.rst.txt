@@ -102,17 +102,17 @@ The twelve vertices of the cuboctahedron reside at the midpoints of the twelve e
    :header-rows: 1
 
    * - Vertex Group
-     - Exact Symbolic Coordinates $(x, y, z)$
-     - Circumquadrance $Q_{\text{out}}$
-   * - $xy$-plane (4 vertices)
-     - $(1, 1, 0), \; (1, -1, 0), \; (-1, 1, 0), \; (-1, -1, 0)$
-     - $1^2 + 1^2 + 0^2 = 2$
-   * - $yz$-plane (4 vertices)
-     - $(0, 1, 1), \; (0, 1, -1), \; (0, -1, 1), \; (0, -1, -1)$
-     - $0^2 + 1^2 + 1^2 = 2$
-   * - $zx$-plane (4 vertices)
-     - $(1, 0, 1), \; (1, 0, -1), \; (-1, 0, 1), \; (-1, 0, -1)$
-     - $1^2 + 0^2 + 1^2 = 2$
+     - Exact Symbolic Coordinates :math:`(x, y, z)`
+     - Circumquadrance :math:`Q_{\text{out}}`
+   * - :math:`xy`-plane (4 vertices)
+     - :math:`(1, 1, 0), \; (1, -1, 0), \; (-1, 1, 0), \; (-1, -1, 0)`
+     - :math:`1^2 + 1^2 + 0^2 = 2`
+   * - :math:`yz`-plane (4 vertices)
+     - :math:`(0, 1, 1), \; (0, 1, -1), \; (0, -1, 1), \; (0, -1, -1)`
+     - :math:`0^2 + 1^2 + 1^2 = 2`
+   * - :math:`zx`-plane (4 vertices)
+     - :math:`(1, 0, 1), \; (1, 0, -1), \; (-1, 0, 1), \; (-1, 0, -1)`
+     - :math:`1^2 + 0^2 + 1^2 = 2`
 
 Remarkably, the edge length equals the distance from the center to each vertex: :math:`Q_E = Q_{\text{out}} = 2`, making the cuboctahedron the unique central vector equilibrium (Buckminster Fuller's *Jitterbug* core).
 

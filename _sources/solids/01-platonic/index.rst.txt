@@ -50,74 +50,74 @@ Comparative Synthesis Ledger
      - Greek
      - Latin
      - Element
-     - $\{p, q\}$
-     - $V$
-     - $E$
-     - $F$
-     - Spread $s$
-     - $Q_{\text{in}} / Q_{\text{out}}$
+     - :math:`\{p, q\}`
+     - :math:`V`
+     - :math:`E`
+     - :math:`F`
+     - Spread :math:`s`
+     - :math:`Q_{\text{in}} / Q_{\text{out}}`
      - Dual
-     - Vacuum $\chi, g$
+     - Vacuum :math:`\chi, g`
    * - :doc:`Tetrahedron <tetrahedron/index>`
      - Τετράεδρον
      - *Tetrahedron*
      - **Fire**
-     - $\{3, 3\}$
+     - :math:`\{3, 3\}`
      - 4
      - 6
      - 4
-     - $8/9$
-     - $1/9$
+     - :math:`8/9`
+     - :math:`1/9`
      - Self-dual
-     - $\chi = -4, g = 3$
+     - :math:`\chi = -4, g = 3`
    * - :doc:`Hexahedron <hexahedron/index>`
      - Ἑξάεδρον
      - *Exahedron*
      - **Earth**
-     - $\{4, 3\}$
+     - :math:`\{4, 3\}`
      - 8
      - 12
      - 6
-     - $1$
-     - $1/3$
+     - :math:`1`
+     - :math:`1/3`
      - Octahedron
-     - $\chi = -8, g = 5$
+     - :math:`\chi = -8, g = 5`
    * - :doc:`Octahedron <octahedron/index>`
      - Ὀκτάεδρον
      - *Octahedron*
      - **Air**
-     - $\{3, 4\}$
+     - :math:`\{3, 4\}`
      - 6
      - 12
      - 8
-     - $8/9$
-     - $1/3$
+     - :math:`8/9`
+     - :math:`1/3`
      - Hexahedron
-     - $\chi = -12, g = 7$
+     - :math:`\chi = -12, g = 7`
    * - :doc:`Icosahedron <icosahedron/index>`
      - Εἰκοσάεδρον
      - *Icosahedron*
      - **Water**
-     - $\{3, 5\}$
+     - :math:`\{3, 5\}`
      - 12
      - 30
      - 20
-     - $4/9$
-     - $\frac{4\phi+3}{15}$
+     - :math:`4/9`
+     - :math:`\frac{4\phi+3}{15}`
      - Dodecahedron
-     - $\chi = -36, g = 19$
+     - :math:`\chi = -36, g = 19`
    * - :doc:`Dodecahedron <dodecahedron/index>`
      - Δωδεκάεδρον
      - *Dodecahedron*
      - **Aether**
-     - $\{5, 3\}$
+     - :math:`\{5, 3\}`
      - 20
      - 30
      - 12
-     - $4/5$
-     - $\frac{4\phi+3}{15}$
+     - :math:`4/5`
+     - :math:`\frac{4\phi+3}{15}`
      - Icosahedron
-     - $\chi = -20, g = 11$
+     - :math:`\chi = -20, g = 11`
 
 3D Rational Trigonometry Dihedral Spread Proof
 ----------------------------------------------

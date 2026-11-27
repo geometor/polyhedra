@@ -112,32 +112,32 @@ In the GEOMETOR formulation, the 20 vertices of the regular dodecahedron are for
    :header-rows: 1
 
    * - Vertex Index
-     - Exact Symbolic Coordinates $(x, y, z)$
+     - Exact Symbolic Coordinates :math:`(x, y, z)`
      - Geometric Role
-   * - $V_0 .. V_3$
-     - $(1, 1, 1), (1, 1, -1), (1, -1, 1), (1, -1, -1)$
-     - Cube corners ($+x$ octants)
-   * - $V_4 .. V_7$
-     - $(-1, 1, 1), (-1, 1, -1), (-1, -1, 1), (-1, -1, -1)$
-     - Cube corners ($-x$ octants)
-   * - $V_8, V_9$
-     - $(0, \phi^{-1}, \phi), (0, \phi^{-1}, -\phi)$
-     - Golden ridge on $yz$-plane ($+y$)
-   * - $V_{10}, V_{11}$
-     - $(0, -\phi^{-1}, \phi), (0, -\phi^{-1}, -\phi)$
-     - Golden ridge on $yz$-plane ($-y$)
-   * - $V_{12}, V_{13}$
-     - $(\phi^{-1}, \phi, 0), (\phi^{-1}, -\phi, 0)$
-     - Golden ridge on $xy$-plane ($+x$)
-   * - $V_{14}, V_{15}$
-     - $(-\phi^{-1}, \phi, 0), (-\phi^{-1}, -\phi, 0)$
-     - Golden ridge on $xy$-plane ($-x$)
-   * - $V_{16}, V_{17}$
-     - $(\phi, 0, \phi^{-1}), (\phi, 0, -\phi^{-1})$
-     - Golden ridge on $zx$-plane ($+z$)
-   * - $V_{18}, V_{19}$
-     - $(-\phi, 0, \phi^{-1}), (-\phi, 0, -\phi^{-1})$
-     - Golden ridge on $zx$-plane ($-z$)
+   * - :math:`V_0 .. V_3`
+     - :math:`(1, 1, 1), (1, 1, -1), (1, -1, 1), (1, -1, -1)`
+     - Cube corners (:math:`+x` octants)
+   * - :math:`V_4 .. V_7`
+     - :math:`(-1, 1, 1), (-1, 1, -1), (-1, -1, 1), (-1, -1, -1)`
+     - Cube corners (:math:`-x` octants)
+   * - :math:`V_8, V_9`
+     - :math:`(0, \phi^{-1}, \phi), (0, \phi^{-1}, -\phi)`
+     - Golden ridge on :math:`yz`-plane (:math:`+y`)
+   * - :math:`V_{10}, V_{11}`
+     - :math:`(0, -\phi^{-1}, \phi), (0, -\phi^{-1}, -\phi)`
+     - Golden ridge on :math:`yz`-plane (:math:`-y`)
+   * - :math:`V_{12}, V_{13}`
+     - :math:`(\phi^{-1}, \phi, 0), (\phi^{-1}, -\phi, 0)`
+     - Golden ridge on :math:`xy`-plane (:math:`+x`)
+   * - :math:`V_{14}, V_{15}`
+     - :math:`(-\phi^{-1}, \phi, 0), (-\phi^{-1}, -\phi, 0)`
+     - Golden ridge on :math:`xy`-plane (:math:`-x`)
+   * - :math:`V_{16}, V_{17}`
+     - :math:`(\phi, 0, \phi^{-1}), (\phi, 0, -\phi^{-1})`
+     - Golden ridge on :math:`zx`-plane (:math:`+z`)
+   * - :math:`V_{18}, V_{19}`
+     - :math:`(-\phi, 0, \phi^{-1}), (-\phi, 0, -\phi^{-1})`
+     - Golden ridge on :math:`zx`-plane (:math:`-z`)
 
 Every vertex lies on the exact same circumscribing sphere:
 

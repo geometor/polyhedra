@@ -105,13 +105,13 @@ In the GEOMETOR formulation, the 60 vertices of the truncated icosahedron are ge
      - Exact Coordinate Generator
      - Number of Vertices
    * - Orbit A (axial)
-     - $(0, \pm 1/3, \pm (3\phi+1)/3)$ and cyclic permutations
+     - :math:`(0, \pm 1/3, \pm (3\phi+1)/3)` and cyclic permutations
      - 12 vertices
    * - Orbit B (planar)
-     - $(\pm 1/3, \pm (2\phi-1)/3, \pm 2\phi/3)$ and cyclic permutations
+     - :math:`(\pm 1/3, \pm (2\phi-1)/3, \pm 2\phi/3)` and cyclic permutations
      - 24 vertices
    * - Orbit C (spatial)
-     - $(\pm 2/3, \pm \phi/3, \pm (2\phi+1)/3)$ and cyclic permutations
+     - :math:`(\pm 2/3, \pm \phi/3, \pm (2\phi+1)/3)` and cyclic permutations
      - 24 vertices
 
 Every vertex has exact circumquadrance:

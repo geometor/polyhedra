@@ -117,14 +117,14 @@ Topological Invariants of the Platonic Vacua
    :widths: 16 10 10 10 10 10 12 12 10
 
    * - Solid
-     - Base $V$
-     - Base $E$
-     - Base $F$
-     - $V_{\text{vac}}$
-     - $E_{\text{vac}}$
-     - $F_{\text{vac}}$
-     - $\chi_{\text{vac}}$
-     - Genus $g$
+     - Base :math:`V`
+     - Base :math:`E`
+     - Base :math:`F`
+     - :math:`V_{\text{vac}}`
+     - :math:`E_{\text{vac}}`
+     - :math:`F_{\text{vac}}`
+     - :math:`\chi_{\text{vac}}`
+     - Genus :math:`g`
    * - **Tetrahedron**
      - 4
      - 6
@@ -132,7 +132,7 @@ Topological Invariants of the Platonic Vacua
      - 32
      - 72
      - 36
-     - $-4$
+     - :math:`-4`
      - **3**
    * - **Hexahedron**
      - 8
@@ -141,7 +141,7 @@ Topological Invariants of the Platonic Vacua
      - 64
      - 144
      - 72
-     - $-8$
+     - :math:`-8`
      - **5**
    * - **Octahedron**
      - 6
@@ -150,7 +150,7 @@ Topological Invariants of the Platonic Vacua
      - 60
      - 144
      - 72
-     - $-12$
+     - :math:`-12`
      - **7**
    * - **Dodecahedron**
      - 20
@@ -159,7 +159,7 @@ Topological Invariants of the Platonic Vacua
      - 160
      - 360
      - 180
-     - $-20$
+     - :math:`-20`
      - **11**
    * - **Icosahedron**
      - 12
@@ -168,7 +168,7 @@ Topological Invariants of the Platonic Vacua
      - 144
      - 360
      - 180
-     - $-36$
+     - :math:`-36`
      - **19**
 
 Leonardo Plate Concordance (Tabulae I–LII)
@@ -191,7 +191,7 @@ The following concordance correlates all forty principal polyhedral plates of Le
      - Folio 0187
      - *Tetrahedron Planum Solidum*
    * -
-     - vacuum ($g=3$)
+     - vacuum (:math:`g=3`)
      - Tabula II
      - Folio 0189
      - *Tetrahedron Planum Vacuum*
@@ -221,7 +221,7 @@ The following concordance correlates all forty principal polyhedral plates of Le
      - Folio 0199
      - *Exahedron sive Cubus Planum Solidum*
    * -
-     - vacuum ($g=5$)
+     - vacuum (:math:`g=5`)
      - Tabula VIII
      - Folio 0201
      - *Exahedron Planum Vacuum*
@@ -261,7 +261,7 @@ The following concordance correlates all forty principal polyhedral plates of Le
      - Folio 0219
      - *Octahedron Planum Solidum*
    * -
-     - vacuum ($g=7$)
+     - vacuum (:math:`g=7`)
      - Tabula XVI
      - Folio 0221
      - *Octahedron Planum Vacuum*
@@ -291,7 +291,7 @@ The following concordance correlates all forty principal polyhedral plates of Le
      - Folio 0231
      - *Icosahedron Planum Solidum*
    * -
-     - vacuum ($g=19$)
+     - vacuum (:math:`g=19`)
      - Tabula XXII
      - Folio 0233
      - *Icosahedron Planum Vacuum*
@@ -321,7 +321,7 @@ The following concordance correlates all forty principal polyhedral plates of Le
      - Folio 0243
      - *Dodecahedron Planum Solidum*
    * -
-     - vacuum ($g=11$)
+     - vacuum (:math:`g=11`)
      - Tabula XXVIII
      - Folio 0245
      - *Dodecahedron Planum Vacuum*
@@ -371,17 +371,17 @@ The following concordance correlates all forty principal polyhedral plates of Le
      - Folio 0283
      - *Pyramis Laterata Quadrangula Solida*
    * -
-     - vacua ($g=4$)
+     - vacua (:math:`g=4`)
      - Tabula XLVIII
      - Folio 0287
      - *Pyramis Laterata Quadrangula Vacua*
    * - **Pyramis Penthagona**
-     - solida ($J_2$)
+     - solida (:math:`J_2`)
      - Tabula LI
      - Folio 0293
      - *Pyramis Laterata Penthagona Solida*
    * -
-     - vacua ($g=5$)
+     - vacua (:math:`g=5`)
      - Tabula LII
      - Folio 0295
      - *Pyramis Laterata Penthagona Vacua*

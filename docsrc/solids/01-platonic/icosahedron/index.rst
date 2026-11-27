@@ -106,44 +106,44 @@ In the GEOMETOR formulation, the 12 vertices of the regular icosahedron are gene
    :header-rows: 1
 
    * - Vertex Index
-     - Exact Symbolic Coordinates $(x, y, z)$
-     - Circumquadrance $Q_{\text{out}}$
-   * - $V_0$
-     - $(0, 1, \phi)$
-     - $0 + 1 + \phi^2 = \phi + 2$
-   * - $V_1$
-     - $(0, 1, -\phi)$
-     - $0 + 1 + \phi^2 = \phi + 2$
-   * - $V_2$
-     - $(0, -1, \phi)$
-     - $0 + 1 + \phi^2 = \phi + 2$
-   * - $V_3$
-     - $(0, -1, -\phi)$
-     - $0 + 1 + \phi^2 = \phi + 2$
-   * - $V_4$
-     - $(1, \phi, 0)$
-     - $1 + \phi^2 + 0 = \phi + 2$
-   * - $V_5$
-     - $(1, -\phi, 0)$
-     - $1 + \phi^2 + 0 = \phi + 2$
-   * - $V_6$
-     - $(-1, \phi, 0)$
-     - $1 + \phi^2 + 0 = \phi + 2$
-   * - $V_7$
-     - $(-1, -\phi, 0)$
-     - $1 + \phi^2 + 0 = \phi + 2$
-   * - $V_8$
-     - $(\phi, 0, 1)$
-     - $\phi^2 + 0 + 1 = \phi + 2$
-   * - $V_9$
-     - $(\phi, 0, -1)$
-     - $\phi^2 + 0 + 1 = \phi + 2$
-   * - $V_{10}$
-     - $(-\phi, 0, 1)$
-     - $\phi^2 + 0 + 1 = \phi + 2$
-   * - $V_{11}$
-     - $(-\phi, 0, -1)$
-     - $\phi^2 + 0 + 1 = \phi + 2$
+     - Exact Symbolic Coordinates :math:`(x, y, z)`
+     - Circumquadrance :math:`Q_{\text{out}}`
+   * - :math:`V_0`
+     - :math:`(0, 1, \phi)`
+     - :math:`0 + 1 + \phi^2 = \phi + 2`
+   * - :math:`V_1`
+     - :math:`(0, 1, -\phi)`
+     - :math:`0 + 1 + \phi^2 = \phi + 2`
+   * - :math:`V_2`
+     - :math:`(0, -1, \phi)`
+     - :math:`0 + 1 + \phi^2 = \phi + 2`
+   * - :math:`V_3`
+     - :math:`(0, -1, -\phi)`
+     - :math:`0 + 1 + \phi^2 = \phi + 2`
+   * - :math:`V_4`
+     - :math:`(1, \phi, 0)`
+     - :math:`1 + \phi^2 + 0 = \phi + 2`
+   * - :math:`V_5`
+     - :math:`(1, -\phi, 0)`
+     - :math:`1 + \phi^2 + 0 = \phi + 2`
+   * - :math:`V_6`
+     - :math:`(-1, \phi, 0)`
+     - :math:`1 + \phi^2 + 0 = \phi + 2`
+   * - :math:`V_7`
+     - :math:`(-1, -\phi, 0)`
+     - :math:`1 + \phi^2 + 0 = \phi + 2`
+   * - :math:`V_8`
+     - :math:`(\phi, 0, 1)`
+     - :math:`\phi^2 + 0 + 1 = \phi + 2`
+   * - :math:`V_9`
+     - :math:`(\phi, 0, -1)`
+     - :math:`\phi^2 + 0 + 1 = \phi + 2`
+   * - :math:`V_{10}`
+     - :math:`(-\phi, 0, 1)`
+     - :math:`\phi^2 + 0 + 1 = \phi + 2`
+   * - :math:`V_{11}`
+     - :math:`(-\phi, 0, -1)`
+     - :math:`\phi^2 + 0 + 1 = \phi + 2`
 
 Face Cycles & Normal Orientations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

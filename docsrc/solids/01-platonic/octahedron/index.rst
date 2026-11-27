@@ -106,26 +106,26 @@ In the GEOMETOR formulation, the octahedron resides directly on the six Cartesia
    :header-rows: 1
 
    * - Vertex Index
-     - Exact Symbolic Coordinates $(x, y, z)$
-     - Circumquadrance $Q_{\text{out}}$
-   * - $V_0$
-     - $(1, 0, 0)$
-     - $1^2 + 0^2 + 0^2 = 1$
-   * - $V_1$
-     - $(-1, 0, 0)$
-     - $(-1)^2 + 0^2 + 0^2 = 1$
-   * - $V_2$
-     - $(0, 1, 0)$
-     - $0^2 + 1^2 + 0^2 = 1$
-   * - $V_3$
-     - $(0, -1, 0)$
-     - $0^2 + (-1)^2 + 0^2 = 1$
-   * - $V_4$
-     - $(0, 0, 1)$
-     - $0^2 + 0^2 + 1^2 = 1$
-   * - $V_5$
-     - $(0, 0, -1)$
-     - $0^2 + 0^2 + (-1)^2 = 1$
+     - Exact Symbolic Coordinates :math:`(x, y, z)`
+     - Circumquadrance :math:`Q_{\text{out}}`
+   * - :math:`V_0`
+     - :math:`(1, 0, 0)`
+     - :math:`1^2 + 0^2 + 0^2 = 1`
+   * - :math:`V_1`
+     - :math:`(-1, 0, 0)`
+     - :math:`(-1)^2 + 0^2 + 0^2 = 1`
+   * - :math:`V_2`
+     - :math:`(0, 1, 0)`
+     - :math:`0^2 + 1^2 + 0^2 = 1`
+   * - :math:`V_3`
+     - :math:`(0, -1, 0)`
+     - :math:`0^2 + (-1)^2 + 0^2 = 1`
+   * - :math:`V_4`
+     - :math:`(0, 0, 1)`
+     - :math:`0^2 + 0^2 + 1^2 = 1`
+   * - :math:`V_5`
+     - :math:`(0, 0, -1)`
+     - :math:`0^2 + 0^2 + (-1)^2 = 1`
 
 Face Cycles & Normal Orientations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

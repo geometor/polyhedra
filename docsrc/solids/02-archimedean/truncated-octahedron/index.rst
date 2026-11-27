@@ -104,14 +104,14 @@ In the GEOMETOR formulation, the 24 vertices of the truncated octahedron are gen
    * - Coordinate Family
      - Exact Symbolic Generator
      - Number of Vertices
-   * - $x = 0$ plane
-     - $(0, \pm 1/3, \pm 2/3), \; (0, \pm 2/3, \pm 1/3)$
+   * - :math:`x = 0` plane
+     - :math:`(0, \pm 1/3, \pm 2/3), \; (0, \pm 2/3, \pm 1/3)`
      - 8 vertices
-   * - $y = 0$ plane
-     - $(\pm 1/3, 0, \pm 2/3), \; (\pm 2/3, 0, \pm 1/3)$
+   * - :math:`y = 0` plane
+     - :math:`(\pm 1/3, 0, \pm 2/3), \; (\pm 2/3, 0, \pm 1/3)`
      - 8 vertices
-   * - $z = 0$ plane
-     - $(\pm 1/3, \pm 2/3, 0), \; (\pm 2/3, \pm 1/3, 0)$
+   * - :math:`z = 0` plane
+     - :math:`(\pm 1/3, \pm 2/3, 0), \; (\pm 2/3, \pm 1/3, 0)`
      - 8 vertices
 
 Every vertex has exact rational circumquadrance:

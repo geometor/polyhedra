@@ -1,0 +1,1781 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "polyhedra",
+    "repo_name": "polyhedra",
+    "title": "Polyhedra",
+    "base_url": "https://geometor.github.io/polyhedra",
+    "github_url": "https://github.com/geometor/polyhedra",
+    "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg"
+  },
+  "cards": {
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "Changelog",
+      "url": "https://geometor.github.io/polyhedra/changelog.html",
+      "description": "Added universal Dual and Golden φ buttons across all 26 interactive data-solid 3D studios: - Dual (buildFaceCenterDual): Constructs the exact inscribed Face-Center Dual whose vertices are the centroids of every side (rendering depth-cued…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Changelog"
+    },
+    "golden/dodecahedron_five_cubes": {
+      "id": "golden/dodecahedron_five_cubes",
+      "docname": "golden/dodecahedron_five_cubes",
+      "type": "theorem",
+      "title": "Five Inscribed Cubes in the Dodecahedron",
+      "url": "https://geometor.github.io/polyhedra/golden/dodecahedron_five_cubes.html",
+      "description": "Euclid XIII.17 Roof Construction, the Sixty Pentagonal Diagonals, and the A_5 Orbit",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/dodeca_five_cubes.svg",
+      "image_alt": "Five Inscribed Cubes in the Regular Dodecahedron",
+      "facets": {
+        "tags": [
+          "phi",
+          "golden-ratio",
+          "dodecahedron",
+          "cube",
+          "euclid",
+          "five-cubes"
+        ],
+        "categories": [
+          "golden-proportions"
+        ]
+      }
+    },
+    "golden/golden_rectangles": {
+      "id": "golden/golden_rectangles",
+      "docname": "golden/golden_rectangles",
+      "type": "theorem",
+      "title": "Golden Rectangles of the Icosahedron",
+      "url": "https://geometor.github.io/polyhedra/golden/golden_rectangles.html",
+      "description": "Three Mutually Orthogonal Planes, Exact Circumquadrance, and the Keplerian Meridian",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/icosa_golden_rects.svg",
+      "image_alt": "Three Mutually Orthogonal Golden Rectangles in the Icosahedron",
+      "facets": {
+        "tags": [
+          "phi",
+          "golden-ratio",
+          "icosahedron",
+          "golden-rectangles",
+          "euclid"
+        ],
+        "categories": [
+          "golden-proportions"
+        ]
+      }
+    },
+    "golden/index": {
+      "id": "golden/index",
+      "docname": "golden/index",
+      "type": "book",
+      "title": "Golden Proportions in Polyhedra",
+      "url": "https://geometor.github.io/polyhedra/golden/",
+      "subtitle": "Exact Symbolic Geometry · Divine Proportion Invariants · Keplerian Compounds",
+      "description": "Exact Algebraic Embeddings of the Divine Proportion across Regular and Dual Solids",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/icosa_golden_rects.svg",
+      "image_alt": "Three Mutually Orthogonal Golden Rectangles in the Icosahedron"
+    },
+    "golden/octahedron_icosahedron": {
+      "id": "golden/octahedron_icosahedron",
+      "docname": "golden/octahedron_icosahedron",
+      "type": "theorem",
+      "title": "Golden Division of the Octahedron",
+      "url": "https://geometor.github.io/polyhedra/golden/octahedron_icosahedron.html",
+      "description": "Continuous Morphism from Cuboctahedron to Regular Icosahedron via Edge Division",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/octa_to_icosa.svg",
+      "image_alt": "Golden Division of the Octahedron to Regular Icosahedron",
+      "facets": {
+        "tags": [
+          "phi",
+          "golden-ratio",
+          "octahedron",
+          "icosahedron",
+          "pacioli",
+          "continuous-morphism"
+        ],
+        "categories": [
+          "golden-proportions"
+        ]
+      }
+    },
+    "golden/odom_tetrahedron_section": {
+      "id": "golden/odom_tetrahedron_section",
+      "docname": "golden/odom_tetrahedron_section",
+      "type": "theorem",
+      "title": "George Odom’s Golden Construction in the Tetrahedron (1983)",
+      "url": "https://geometor.github.io/polyhedra/golden/odom_tetrahedron_section.html",
+      "description": "The Divine Proportion Hidden in the Equilateral Triangle and Regular Tetrahedron",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/odom_tetrahedron_section.svg",
+      "image_alt": "George Odom’s Golden Ratio Construction in the Regular Tetrahedron",
+      "facets": {
+        "tags": [
+          "phi",
+          "golden-ratio",
+          "tetrahedron",
+          "odom-theorem",
+          "midsphere"
+        ],
+        "categories": [
+          "golden-proportions"
+        ]
+      }
+    },
+    "golden/rhombic_triacontahedron": {
+      "id": "golden/rhombic_triacontahedron",
+      "docname": "golden/rhombic_triacontahedron",
+      "type": "theorem",
+      "title": "Kepler’s Rhombic Triacontahedron (1611)",
+      "url": "https://geometor.github.io/polyhedra/golden/rhombic_triacontahedron.html",
+      "description": "The Thirty Golden Rhombi of the Rhombic Triacontahedron",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/rhombic_triacontahedron.svg",
+      "image_alt": "Kepler’s Rhombic Triacontahedron with 30 Golden Rhombic Faces",
+      "facets": {
+        "tags": [
+          "phi",
+          "golden-ratio",
+          "rhombic-triacontahedron",
+          "kepler",
+          "catalan-solids"
+        ],
+        "categories": [
+          "golden-proportions"
+        ]
+      }
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Polyhedra",
+      "url": "https://geometor.github.io/polyhedra/",
+      "description": "Quinque corpora regularia sunt: tetraedron, exaedron sive cubus, octaedron, icosaedron, et dodecaedron. Quorum quodlibet intra sphaeram comprehendi potest. There are five regular solids: the tetrahedron, hexahedron or cube, octahedron…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Polyhedra Medallion"
+    },
+    "leonardo/index": {
+      "id": "leonardo/index",
+      "docname": "leonardo/index",
+      "type": "book",
+      "title": "Leonardo da Vinci’s Polyhedral Plates (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/",
+      "subtitle": "The Sixty Woodcut Plates of Luca Pacioli’s De Divina Proportione & Exact Corpora Vacua",
+      "description": "The Sixty Woodcut Plates of Luca Pacioli’s De Divina Proportione",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0187.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula I Folio 0187 - Tetrahedron Planum Solidum"
+    },
+    "leonardo/tabula-01-02-tetrahedron": {
+      "id": "leonardo/tabula-01-02-tetrahedron",
+      "docname": "leonardo/tabula-01-02-tetrahedron",
+      "type": "plate",
+      "title": "Tabulae I–II: Tetrahedron Planum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-01-02-tetrahedron.html",
+      "description": "The Regular Tetrahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0187.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula I Folio 0187 - Tetrahedron Planum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "tetrahedron",
+          "platonic-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "platonic"
+        ]
+      }
+    },
+    "leonardo/tabula-03-04-tetrahedron-abscisum": {
+      "id": "leonardo/tabula-03-04-tetrahedron-abscisum",
+      "docname": "leonardo/tabula-03-04-tetrahedron-abscisum",
+      "type": "plate",
+      "title": "Tabulae III–IIII: Tetrahedron Abscisum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-03-04-tetrahedron-abscisum.html",
+      "description": "The Truncated Tetrahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0191.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula III Folio 0191 - Tetrahedron Abscisum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "truncated-tetrahedron",
+          "tetrahedron-abscisum",
+          "archimedean-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "archimedean"
+        ]
+      }
+    },
+    "leonardo/tabula-05-06-tetrahedron-elevatum": {
+      "id": "leonardo/tabula-05-06-tetrahedron-elevatum",
+      "docname": "leonardo/tabula-05-06-tetrahedron-elevatum",
+      "type": "plate",
+      "title": "Tabulae V–VI: Tetrahedron Elevatum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-05-06-tetrahedron-elevatum.html",
+      "description": "The Triakis Tetrahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0195.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula V Folio 0195 - Tetrahedron Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "tetrahedron-elevatum",
+          "triakis-tetrahedron",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-07-08-hexahedron": {
+      "id": "leonardo/tabula-07-08-hexahedron",
+      "docname": "leonardo/tabula-07-08-hexahedron",
+      "type": "plate",
+      "title": "Tabulae VII–VIII: Exahedron Planum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-07-08-hexahedron.html",
+      "description": "The Regular Hexahedron (Cube) in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0199.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula VII Folio 0199 - Exahedron Planum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "hexahedron",
+          "cube",
+          "platonic-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "platonic"
+        ]
+      }
+    },
+    "leonardo/tabula-09-10-hexahedron-abscisum": {
+      "id": "leonardo/tabula-09-10-hexahedron-abscisum",
+      "docname": "leonardo/tabula-09-10-hexahedron-abscisum",
+      "type": "plate",
+      "title": "Tabulae VIIII–X: Exahedron Abscisum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-09-10-hexahedron-abscisum.html",
+      "description": "The Cuboctahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0203.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula VIIII Folio 0203 - Exahedron Abscisum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "cuboctahedron",
+          "hexahedron-abscisum",
+          "archimedean-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "archimedean"
+        ]
+      }
+    },
+    "leonardo/tabula-11-12-hexahedron-elevatum": {
+      "id": "leonardo/tabula-11-12-hexahedron-elevatum",
+      "docname": "leonardo/tabula-11-12-hexahedron-elevatum",
+      "type": "plate",
+      "title": "Tabulae XI–XII: Exahedron Elevatum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-11-12-hexahedron-elevatum.html",
+      "description": "The Tetrakis Hexahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0207.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XI Folio 0207 - Exahedron Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "hexahedron-elevatum",
+          "tetrakis-hexahedron",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-13-14-hexahedron-abscisum-elevatum": {
+      "id": "leonardo/tabula-13-14-hexahedron-abscisum-elevatum",
+      "docname": "leonardo/tabula-13-14-hexahedron-abscisum-elevatum",
+      "type": "plate",
+      "title": "Tabulae XIII–XIIII: Exahedron Abscisum Elevatum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-13-14-hexahedron-abscisum-elevatum.html",
+      "description": "The Compound Elevated Cuboctahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0211.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XIII Folio 0211 - Exahedron Abscisum Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "cuboctahedron-elevatum",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-15-16-octahedron": {
+      "id": "leonardo/tabula-15-16-octahedron",
+      "docname": "leonardo/tabula-15-16-octahedron",
+      "type": "plate",
+      "title": "Tabulae XV–XVI: Octahedron Planum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-15-16-octahedron.html",
+      "description": "The Regular Octahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0219.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XV Folio 0219 - Octahedron Planum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "octahedron",
+          "platonic-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "platonic"
+        ]
+      }
+    },
+    "leonardo/tabula-17-18-octahedron-abscisum": {
+      "id": "leonardo/tabula-17-18-octahedron-abscisum",
+      "docname": "leonardo/tabula-17-18-octahedron-abscisum",
+      "type": "plate",
+      "title": "Tabulae XVII–XVIII: Octahedron Abscisum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-17-18-octahedron-abscisum.html",
+      "description": "The Truncated Octahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0223.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XVII Folio 0223 - Octahedron Abscisum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "truncated-octahedron",
+          "octahedron-abscisum",
+          "archimedean-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "archimedean"
+        ]
+      }
+    },
+    "leonardo/tabula-19-20-octahedron-elevatum": {
+      "id": "leonardo/tabula-19-20-octahedron-elevatum",
+      "docname": "leonardo/tabula-19-20-octahedron-elevatum",
+      "type": "plate",
+      "title": "Tabulae XIX–XX: Octahedron Elevatum — Stella Octangula (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-19-20-octahedron-elevatum.html",
+      "description": "The Compound of Two Dual Tetrahedra in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0227.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XIX Folio 0227 - Octahedron Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "stella-octangula",
+          "octahedron-elevatum",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-21-22-icosahedron": {
+      "id": "leonardo/tabula-21-22-icosahedron",
+      "docname": "leonardo/tabula-21-22-icosahedron",
+      "type": "plate",
+      "title": "Tabulae XXI–XXII: Icosahedron Planum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-21-22-icosahedron.html",
+      "description": "The Regular Icosahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0231.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXI Folio 0231 - Icosahedron Planum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "icosahedron",
+          "platonic-solids",
+          "golden-ratio"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "platonic"
+        ]
+      }
+    },
+    "leonardo/tabula-23-24-icosahedron-abscisum": {
+      "id": "leonardo/tabula-23-24-icosahedron-abscisum",
+      "docname": "leonardo/tabula-23-24-icosahedron-abscisum",
+      "type": "plate",
+      "title": "Tabulae XXIII–XXIIII: Icosahedron Abscisum — The Fullerene (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-23-24-icosahedron-abscisum.html",
+      "description": "The Truncated Icosahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0235.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXIII Folio 0235 - Icosahedron Abscisum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "truncated-icosahedron",
+          "buckyball",
+          "fullerene",
+          "archimedean-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "archimedean"
+        ]
+      }
+    },
+    "leonardo/tabula-25-26-icosahedron-elevatum": {
+      "id": "leonardo/tabula-25-26-icosahedron-elevatum",
+      "docname": "leonardo/tabula-25-26-icosahedron-elevatum",
+      "type": "plate",
+      "title": "Tabulae XXV–XXVI: Icosahedron Elevatum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-25-26-icosahedron-elevatum.html",
+      "description": "The Triakis Icosahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0239.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXV Folio 0239 - Icosahedron Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "icosahedron-elevatum",
+          "triakis-icosahedron",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-27-28-dodecahedron": {
+      "id": "leonardo/tabula-27-28-dodecahedron",
+      "docname": "leonardo/tabula-27-28-dodecahedron",
+      "type": "plate",
+      "title": "Tabulae XXVII–XXVIII: Dodecahedron Planum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-27-28-dodecahedron.html",
+      "description": "The Regular Dodecahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0243.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXVII Folio 0243 - Dodecahedron Planum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "dodecahedron",
+          "platonic-solids",
+          "golden-ratio"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "platonic"
+        ]
+      }
+    },
+    "leonardo/tabula-29-30-dodecahedron-abscisum": {
+      "id": "leonardo/tabula-29-30-dodecahedron-abscisum",
+      "docname": "leonardo/tabula-29-30-dodecahedron-abscisum",
+      "type": "plate",
+      "title": "Tabulae XXIX–XXX: Dodecahedron Abscisum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-29-30-dodecahedron-abscisum.html",
+      "description": "The Icosidodecahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0247.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXIX Folio 0247 - Dodecahedron Abscisum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "icosidodecahedron",
+          "dodecahedron-abscisum",
+          "archimedean-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "archimedean"
+        ]
+      }
+    },
+    "leonardo/tabula-31-32-dodecahedron-elevatum": {
+      "id": "leonardo/tabula-31-32-dodecahedron-elevatum",
+      "docname": "leonardo/tabula-31-32-dodecahedron-elevatum",
+      "type": "plate",
+      "title": "Tabulae XXXI–XXXII: Dodecahedron Elevatum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-31-32-dodecahedron-elevatum.html",
+      "description": "The Pentakis Dodecahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0251.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXXI Folio 0251 - Dodecahedron Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "dodecahedron-elevatum",
+          "pentakis-dodecahedron",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-33-34-dodecahedron-abscisum-elevatum": {
+      "id": "leonardo/tabula-33-34-dodecahedron-abscisum-elevatum",
+      "docname": "leonardo/tabula-33-34-dodecahedron-abscisum-elevatum",
+      "type": "plate",
+      "title": "Tabulae XXXIII–XXXIIII: Dodecahedron Abscisum Elevatum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-33-34-dodecahedron-abscisum-elevatum.html",
+      "description": "The Compound Elevated Icosidodecahedron in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0255.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXXIII Folio 0255 - Dodecahedron Abscisum Elevatum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "icosidodecahedron-elevatum",
+          "elevated-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "elevated"
+        ]
+      }
+    },
+    "leonardo/tabula-35-36-vigintisex-basium": {
+      "id": "leonardo/tabula-35-36-vigintisex-basium",
+      "docname": "leonardo/tabula-35-36-vigintisex-basium",
+      "type": "plate",
+      "title": "Tabulae XXXV–XXXVI: Vigintisex Basium Planum Solidum et Vacuum (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-35-36-vigintisex-basium.html",
+      "description": "The 26-Base Body (Rhombicuboctahedron) in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0259.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XXXV Folio 0259 - Vigintisex Basium Planum Solidum",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "rhombicuboctahedron",
+          "vigintisex-basium",
+          "archimedean-solids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "archimedean"
+        ]
+      }
+    },
+    "leonardo/tabula-47-48-pyramis-quadrangula": {
+      "id": "leonardo/tabula-47-48-pyramis-quadrangula",
+      "docname": "leonardo/tabula-47-48-pyramis-quadrangula",
+      "type": "plate",
+      "title": "Tabulae XLVII–XLVIII: Pyramis Quadrangula Solida et Vacua (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-47-48-pyramis-quadrangula.html",
+      "description": "The Square Pyramid in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0283.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula XLVII Folio 0283 - Pyramis Laterata Quadrangula Solida",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "square-pyramid",
+          "pyramis-quadrangula",
+          "pyramids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "pyramids"
+        ]
+      }
+    },
+    "leonardo/tabula-51-52-pyramis-penthagona": {
+      "id": "leonardo/tabula-51-52-pyramis-penthagona",
+      "docname": "leonardo/tabula-51-52-pyramis-penthagona",
+      "type": "plate",
+      "title": "Tabulae LI–LII: Pyramis Penthagona Solida et Vacua (1509)",
+      "url": "https://geometor.github.io/polyhedra/leonardo/tabula-51-52-pyramis-penthagona.html",
+      "description": "The Pentagonal Pyramid in Solid and Hollow Perspective by Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_images/0293.g1.png",
+      "image_alt": "Leonardo da Vinci Tabula LI Folio 0293 - Pyramis Laterata Penthagona Solida",
+      "facets": {
+        "tags": [
+          "pacioli",
+          "woodcut",
+          "solidum",
+          "vacuum",
+          "pentagonal-pyramid",
+          "pyramis-penthagona",
+          "johnson-solids",
+          "pyramids"
+        ],
+        "categories": [
+          "leonardo-1509",
+          "pyramids"
+        ]
+      }
+    },
+    "log/26.318-init_polyhedra": {
+      "id": "log/26.318-init_polyhedra",
+      "docname": "log/26.318-init_polyhedra",
+      "type": "log",
+      "title": "Initialize geometor-polyhedra",
+      "url": "https://geometor.github.io/polyhedra/log/26.318-init_polyhedra.html",
+      "description": "Initialization of geometor-polyhedra repository with exact symbolic Platonic solids and Book Codex.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Initialize geometor-polyhedra",
+      "facets": {
+        "date": "2026-11-14"
+      }
+    },
+    "log/26.319-great_pyramid_kepler": {
+      "id": "log/26.319-great_pyramid_kepler",
+      "docname": "log/26.319-great_pyramid_kepler",
+      "type": "log",
+      "title": "Kepler, Squaring the Circle & the Great Pyramid (v0.3.0)",
+      "url": "https://geometor.github.io/polyhedra/log/26.319-great_pyramid_kepler.html",
+      "description": "Exact symbolic modeling, interactive 3D studio, and Book Codex for the 1597 Kepler Right Triangle, Squaring the Circle, and the Geometry of the Great Pyramid.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Kepler, Squaring the Circle & the Great Pyramid (v0.3.0)",
+      "facets": {
+        "date": "2026-11-15"
+      }
+    },
+    "log/26.319-model3d_golden_codex": {
+      "id": "log/26.319-model3d_golden_codex",
+      "docname": "log/26.319-model3d_golden_codex",
+      "type": "log",
+      "title": "Model3D, Golden Proportions & Leonardo Codex (v0.2.0)",
+      "url": "https://geometor.github.io/polyhedra/log/26.319-model3d_golden_codex.html",
+      "description": "Exact 3D symbolic model3d kernel, Conway/Leonardo vacuate operators, Golden Proportions suite, interactive 3D codex viewer, and dedicated Book Codex monographs.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Model3D, Golden Proportions & Leonardo Codex (v0.2.0)",
+      "facets": {
+        "date": "2026-11-15"
+      }
+    },
+    "log/26.319-polyhedra_collections": {
+      "id": "log/26.319-polyhedra_collections",
+      "docname": "log/26.319-polyhedra_collections",
+      "type": "log",
+      "title": "One Polyhedron Per Page & Collection Architecture (v0.4.0)",
+      "url": "https://geometor.github.io/polyhedra/log/26.319-polyhedra_collections.html",
+      "description": "Reorganized the entire Book Codex into a 26-solid one-polyhedron-per-page catalog across 5 geometric families powered by publish collections, inline SVG cards, and universal 3D Solidum/Vacuum viewports.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "One Polyhedron Per Page & Collection Architecture (v0.4.0)",
+      "facets": {
+        "date": "2026-11-15"
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/polyhedra/log/",
+      "description": "Chronological research and development log for geometor.polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/polyhedra/__main__/index": {
+      "id": "modules/api/geometor/polyhedra/__main__/index",
+      "docname": "modules/api/geometor/polyhedra/__main__/index",
+      "type": "article",
+      "title": "geometor.polyhedra.__main__",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/__main__/",
+      "description": "CLI entry point for geometor.polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.__main__"
+    },
+    "modules/api/geometor/polyhedra/catalog/index": {
+      "id": "modules/api/geometor/polyhedra/catalog/index",
+      "docname": "modules/api/geometor/polyhedra/catalog/index",
+      "type": "article",
+      "title": "geometor.polyhedra.catalog",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/catalog/",
+      "description": "Exact symbolic catalog and registry of the 26 canonical polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.catalog"
+    },
+    "modules/api/geometor/polyhedra/cli/index": {
+      "id": "modules/api/geometor/polyhedra/cli/index",
+      "docname": "modules/api/geometor/polyhedra/cli/index",
+      "type": "article",
+      "title": "geometor.polyhedra.cli",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/cli/",
+      "description": "Command-line interface for geometor.polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.cli"
+    },
+    "modules/api/geometor/polyhedra/golden/index": {
+      "id": "modules/api/geometor/polyhedra/golden/index",
+      "docname": "modules/api/geometor/polyhedra/golden/index",
+      "type": "article",
+      "title": "geometor.polyhedra.golden",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/golden/",
+      "description": "Exact symbolic golden proportions and Keplerian compounds in polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.golden"
+    },
+    "modules/api/geometor/polyhedra/model3d/bridge/index": {
+      "id": "modules/api/geometor/polyhedra/model3d/bridge/index",
+      "docname": "modules/api/geometor/polyhedra/model3d/bridge/index",
+      "type": "article",
+      "title": "geometor.polyhedra.model3d.bridge",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/model3d/bridge/",
+      "description": "Bridge module connecting 3D polyhedra to 2D GEOMETOR symbolic models.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.model3d.bridge"
+    },
+    "modules/api/geometor/polyhedra/model3d/index": {
+      "id": "modules/api/geometor/polyhedra/model3d/index",
+      "docname": "modules/api/geometor/polyhedra/model3d/index",
+      "type": "article",
+      "title": "geometor.polyhedra.model3d",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/model3d/",
+      "description": "Exact 3D symbolic geometry, polyhedral models, and 2D bridge.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.model3d"
+    },
+    "modules/api/geometor/polyhedra/model3d/primitives/index": {
+      "id": "modules/api/geometor/polyhedra/model3d/primitives/index",
+      "docname": "modules/api/geometor/polyhedra/model3d/primitives/index",
+      "type": "article",
+      "title": "geometor.polyhedra.model3d.primitives",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/model3d/primitives/",
+      "description": "Exact symbolic 3D geometric primitives and polyhedral models.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.model3d.primitives"
+    },
+    "modules/api/geometor/polyhedra/operators/index": {
+      "id": "modules/api/geometor/polyhedra/operators/index",
+      "docname": "modules/api/geometor/polyhedra/operators/index",
+      "type": "article",
+      "title": "geometor.polyhedra.operators",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/operators/",
+      "description": "Exact symbolic polyhedral operators over algebraic number fields.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.operators"
+    },
+    "modules/api/geometor/polyhedra/platonic/index": {
+      "id": "modules/api/geometor/polyhedra/platonic/index",
+      "docname": "modules/api/geometor/polyhedra/platonic/index",
+      "type": "article",
+      "title": "geometor.polyhedra.platonic",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/platonic/",
+      "description": "Exact symbolic Platonic solids registry and 3D Rational Trigonometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.platonic"
+    },
+    "modules/api/geometor/polyhedra/pyramid/index": {
+      "id": "modules/api/geometor/polyhedra/pyramid/index",
+      "docname": "modules/api/geometor/polyhedra/pyramid/index",
+      "type": "article",
+      "title": "geometor.polyhedra.pyramid",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/pyramid/",
+      "description": "Exact symbolic geometry of the Great Pyramid, Kepler triangle, and circle quadrature.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.pyramid"
+    },
+    "modules/api/geometor/polyhedra/render/exporters/index": {
+      "id": "modules/api/geometor/polyhedra/render/exporters/index",
+      "docname": "modules/api/geometor/polyhedra/render/exporters/index",
+      "type": "article",
+      "title": "geometor.polyhedra.render.exporters",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/render/exporters/",
+      "description": "Export pipelines for 3D polyhedra into Wavefront CAD, IngeTrazo, and Blender.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.render.exporters"
+    },
+    "modules/api/geometor/polyhedra/render/index": {
+      "id": "modules/api/geometor/polyhedra/render/index",
+      "docname": "modules/api/geometor/polyhedra/render/index",
+      "type": "article",
+      "title": "geometor.polyhedra.render",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/render/",
+      "description": "Polyhedral 3D rendering, SVG visualization, and CAD export pipelines.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.render"
+    },
+    "modules/api/geometor/polyhedra/render/svg3d/index": {
+      "id": "modules/api/geometor/polyhedra/render/svg3d/index",
+      "docname": "modules/api/geometor/polyhedra/render/svg3d/index",
+      "type": "article",
+      "title": "geometor.polyhedra.render.svg3d",
+      "url": "https://geometor.github.io/polyhedra/modules/api/geometor/polyhedra/render/svg3d/",
+      "description": "SVG 3D projection and publication-grade geometric renderers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "geometor.polyhedra.render.svg3d"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/polyhedra/modules/",
+      "description": "GEOMETOR Polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "pipeline/index": {
+      "id": "pipeline/index",
+      "docname": "pipeline/index",
+      "type": "book",
+      "title": "3D Symbolic Infrastructure & Multi-Engine Pipeline",
+      "url": "https://geometor.github.io/polyhedra/pipeline/",
+      "subtitle": "Exact Symbolic 3D Modeling, Conway/Pacioli Operators, and Multi-Target Export Architecture",
+      "description": "Exact Symbolic 3D Modeling, Conway/Pacioli Operators, and Multi-Target Export Architecture",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/platonic/octahedron_net.svg",
+      "image_alt": "Unfolded 2D Net of Regular Octahedron"
+    },
+    "pyramid/index": {
+      "id": "pyramid/index",
+      "docname": "pyramid/index",
+      "type": "book",
+      "title": "Kepler, Squaring the Circle & the Great Pyramid",
+      "url": "https://geometor.github.io/polyhedra/pyramid/",
+      "subtitle": "The 1597 Kepler Right Triangle · Circle Quadrature · Old Kingdom 14:11 Seked & Polyhedral Duality",
+      "description": "The 1597 Kepler Right Triangle · Circle Quadrature · Old Kingdom 14:11 Seked & Polyhedral Duality",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/pyramid/kepler_pyramid_3d.svg",
+      "image_alt": "Kepler Golden Pyramid 3D Elemental Projection"
+    },
+    "pyramid/kepler_triangle": {
+      "id": "pyramid/kepler_triangle",
+      "docname": "pyramid/kepler_triangle",
+      "type": "treatise",
+      "title": "The 1597 Kepler Right Triangle & Golden Surface Harmony",
+      "url": "https://geometor.github.io/polyhedra/pyramid/kepler_triangle.html",
+      "description": "Kepler’s Two Treasures of Geometry · The Quartic Field · Herodotus’s Area Law · The Icosahedral Bridge",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/pyramid/kepler_triangle_2d.svg",
+      "image_alt": "The 1597 Kepler Right Triangle (1, √φ, φ)",
+      "facets": {
+        "tags": [
+          "kepler-triangle",
+          "golden-ratio",
+          "great-pyramid",
+          "herodotus",
+          "quartic-field"
+        ],
+        "categories": [
+          "great-pyramid"
+        ]
+      }
+    },
+    "pyramid/seked_and_octahedron": {
+      "id": "pyramid/seked_and_octahedron",
+      "docname": "pyramid/seked_and_octahedron",
+      "type": "treatise",
+      "title": "Egyptian Seked Mensuration, 3D Spreads & Polyhedral Relatives",
+      "url": "https://geometor.github.io/polyhedra/pyramid/seked_and_octahedron.html",
+      "description": "The Royal Cubit · Rhind Papyrus Seked 5½ · Rational Trigonometry · Leonardo’s Vacua · Golden Bipyramid",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/pyramid/kepler_bipyramid_3d.svg",
+      "image_alt": "Egyptian Seked 14:11 & Golden Square Bipyramid",
+      "facets": {
+        "tags": [
+          "seked",
+          "royal-cubit",
+          "rational-trigonometry",
+          "leonardo-vacuum",
+          "golden-bipyramid"
+        ],
+        "categories": [
+          "great-pyramid"
+        ]
+      }
+    },
+    "pyramid/squaring_the_circle": {
+      "id": "pyramid/squaring_the_circle",
+      "docname": "pyramid/squaring_the_circle",
+      "type": "treatise",
+      "title": "Squaring the Circle & the Earth–Moon Cosmogram",
+      "url": "https://geometor.github.io/polyhedra/pyramid/squaring_the_circle.html",
+      "description": "Perimeter Quadrature · The Golden-Pi Algebraic Bridge · Lindemann’s Theorem · The Canonical Cosmogram",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/_static/svg/pyramid/pyramid_squaring_circle_2d.svg",
+      "image_alt": "Squaring the Circle & Great Pyramid Perimeter Quadrature",
+      "facets": {
+        "tags": [
+          "squaring-circle",
+          "perimeter-quadrature",
+          "golden-ratio",
+          "pi",
+          "earth-moon-cosmogram"
+        ],
+        "categories": [
+          "great-pyramid"
+        ]
+      }
+    },
+    "solids/01-platonic/dodecahedron/index": {
+      "id": "solids/01-platonic/dodecahedron/index",
+      "docname": "solids/01-platonic/dodecahedron/index",
+      "type": "solid",
+      "title": "P-01.05 · Dodecahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/01-platonic/dodecahedron/",
+      "description": "Dodecahedron · Field: \\mathbb{Q}(\\phi) · Symmetry: I_h (order 120) · Convex · Euclid Elements XIII.17",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/dodecahedron/dodecahedron.svg",
+      "image_alt": "Dodecahedron",
+      "facets": {
+        "tags": [
+          "platonic",
+          "regular",
+          "aether",
+          "dodecahedron",
+          "phi",
+          "pentagon",
+          "euclid",
+          "pacioli"
+        ],
+        "categories": [
+          "01-platonic"
+        ]
+      }
+    },
+    "solids/01-platonic/hexahedron/index": {
+      "id": "solids/01-platonic/hexahedron/index",
+      "docname": "solids/01-platonic/hexahedron/index",
+      "type": "solid",
+      "title": "P-01.02 · Hexahedron (Cube)",
+      "url": "https://geometor.github.io/polyhedra/solids/01-platonic/hexahedron/",
+      "description": "Exahedron · Field: \\mathbb{Z} · Symmetry: O_h (order 48) · Convex · Euclid Elements XIII.15",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/hexahedron/hexahedron.svg",
+      "image_alt": "Hexahedron (Cube)",
+      "facets": {
+        "tags": [
+          "platonic",
+          "regular",
+          "earth",
+          "cube",
+          "hexahedron",
+          "euclid",
+          "pacioli"
+        ],
+        "categories": [
+          "01-platonic"
+        ]
+      }
+    },
+    "solids/01-platonic/icosahedron/index": {
+      "id": "solids/01-platonic/icosahedron/index",
+      "docname": "solids/01-platonic/icosahedron/index",
+      "type": "solid",
+      "title": "P-01.04 · Icosahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/01-platonic/icosahedron/",
+      "description": "Icosahedron · Field: \\mathbb{Q}(\\phi) · Symmetry: I_h (order 120) · Convex · Euclid Elements XIII.16",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/icosahedron/icosahedron.svg",
+      "image_alt": "Icosahedron",
+      "facets": {
+        "tags": [
+          "platonic",
+          "regular",
+          "water",
+          "icosahedron",
+          "phi",
+          "golden-rectangles",
+          "euclid",
+          "pacioli"
+        ],
+        "categories": [
+          "01-platonic"
+        ]
+      }
+    },
+    "solids/01-platonic/index": {
+      "id": "solids/01-platonic/index",
+      "docname": "solids/01-platonic/index",
+      "type": "family",
+      "title": "P-01 · The Five Platonic Solids",
+      "url": "https://geometor.github.io/polyhedra/solids/01-platonic/",
+      "description": "The five regular convex polyhedra of Plato’s Timaeus and Euclid’s Elements Book XIII, modeled over Z and Q(phi) with pure rational dihedral spreads.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/dodecahedron/dodecahedron.svg",
+      "image_alt": "Regular Dodecahedron"
+    },
+    "solids/01-platonic/octahedron/index": {
+      "id": "solids/01-platonic/octahedron/index",
+      "docname": "solids/01-platonic/octahedron/index",
+      "type": "solid",
+      "title": "P-01.03 · Octahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/01-platonic/octahedron/",
+      "description": "Octahedron · Field: \\mathbb{Z} · Symmetry: O_h (order 48) · Convex · Euclid Elements XIII.14",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/octahedron/octahedron.svg",
+      "image_alt": "Octahedron",
+      "facets": {
+        "tags": [
+          "platonic",
+          "regular",
+          "air",
+          "octahedron",
+          "deltahedron",
+          "euclid",
+          "pacioli"
+        ],
+        "categories": [
+          "01-platonic"
+        ]
+      }
+    },
+    "solids/01-platonic/tetrahedron/index": {
+      "id": "solids/01-platonic/tetrahedron/index",
+      "docname": "solids/01-platonic/tetrahedron/index",
+      "type": "solid",
+      "title": "P-01.01 · Tetrahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/01-platonic/tetrahedron/",
+      "description": "Tetrahedron · Field: \\mathbb{Z} · Symmetry: T_d (order 24) · Convex · Euclid Elements XIII.13",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/tetrahedron/tetrahedron.svg",
+      "image_alt": "Tetrahedron",
+      "facets": {
+        "tags": [
+          "platonic",
+          "regular",
+          "fire",
+          "tetrahedron",
+          "simplex",
+          "euclid",
+          "pacioli"
+        ],
+        "categories": [
+          "01-platonic"
+        ]
+      }
+    },
+    "solids/02-archimedean/cuboctahedron/index": {
+      "id": "solids/02-archimedean/cuboctahedron/index",
+      "docname": "solids/02-archimedean/cuboctahedron/index",
+      "type": "solid",
+      "title": "P-02.02 · Cuboctahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/cuboctahedron/",
+      "description": "Exahedron Abscisum · Field: \\mathbb{Q} · Symmetry: O_h (order 48) · Convex · Archimedes of Syracuse",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/cuboctahedron/cuboctahedron.svg",
+      "image_alt": "Cuboctahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "rectification",
+          "cube",
+          "octahedron",
+          "pacioli",
+          "quasi-regular"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/icosidodecahedron/index": {
+      "id": "solids/02-archimedean/icosidodecahedron/index",
+      "docname": "solids/02-archimedean/icosidodecahedron/index",
+      "type": "solid",
+      "title": "P-02.06 · Icosidodecahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/icosidodecahedron/",
+      "description": "Dodecahedron Abscisum · Field: \\mathbb{Q}(\\phi) · Symmetry: I_h (order 120) · Convex · Archimedes of Syracuse",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/icosidodecahedron/icosidodecahedron.svg",
+      "image_alt": "Icosidodecahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "rectification",
+          "dodecahedron",
+          "icosahedron",
+          "phi",
+          "golden-ratio",
+          "pacioli"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/index": {
+      "id": "solids/02-archimedean/index",
+      "docname": "solids/02-archimedean/index",
+      "type": "family",
+      "title": "P-02 · Archimedean & Abscisa Solids",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/",
+      "description": "Eight uniform semi-regular truncations, midpoint rectifications, and Leonardo da Vinci’s 26-base body modeled over Q, Q(sqrt(2)), and Q(phi).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/rhombicuboctahedron/rhombicuboctahedron.svg",
+      "image_alt": "Rhombicuboctahedron (Vigintisex Basium)"
+    },
+    "solids/02-archimedean/rhombicuboctahedron/index": {
+      "id": "solids/02-archimedean/rhombicuboctahedron/index",
+      "docname": "solids/02-archimedean/rhombicuboctahedron/index",
+      "type": "solid",
+      "title": "P-02.05 · Rhombicuboctahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/rhombicuboctahedron/",
+      "description": "Vigintisex Basium · Field: \\mathbb{Q}(\\sqrt{2}) · Symmetry: O_h (order 48) · Convex · Pacioli & Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/rhombicuboctahedron/rhombicuboctahedron.svg",
+      "image_alt": "Rhombicuboctahedron (Vigintisex Basium)",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "rhombicuboctahedron",
+          "pacioli",
+          "leonardo",
+          "sqrt2",
+          "vigintisex-basium"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/truncated-dodecahedron/index": {
+      "id": "solids/02-archimedean/truncated-dodecahedron/index",
+      "docname": "solids/02-archimedean/truncated-dodecahedron/index",
+      "type": "solid",
+      "title": "P-02.08 · Truncated Dodecahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-dodecahedron/",
+      "description": "Dodecahedron Abscisum Decagonale · Field: \\mathbb{Q}(\\phi) · Symmetry: I_h (order 120) · Convex · Archimedes / Piero",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-dodecahedron/truncated-dodecahedron.svg",
+      "image_alt": "Truncated Dodecahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "truncation",
+          "dodecahedron",
+          "decagon",
+          "phi",
+          "golden-ratio"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/truncated-hexahedron/index": {
+      "id": "solids/02-archimedean/truncated-hexahedron/index",
+      "docname": "solids/02-archimedean/truncated-hexahedron/index",
+      "type": "solid",
+      "title": "P-02.03 · Truncated Hexahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-hexahedron/",
+      "description": "Exahedron Abscisum Octogonale · Field: \\mathbb{Q}(\\sqrt{2}) · Symmetry: O_h (order 48) · Convex · Archimedes / Kepler",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-hexahedron/truncated-hexahedron.svg",
+      "image_alt": "Truncated Hexahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "truncation",
+          "cube",
+          "octagon",
+          "sqrt2"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/truncated-icosahedron/index": {
+      "id": "solids/02-archimedean/truncated-icosahedron/index",
+      "docname": "solids/02-archimedean/truncated-icosahedron/index",
+      "type": "solid",
+      "title": "P-02.07 · Truncated Icosahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-icosahedron/",
+      "description": "Icosahedron Abscisum · Field: \\mathbb{Q}(\\phi) · Symmetry: I_h (order 120) · Convex · Archimedes / Pacioli",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-icosahedron/truncated-icosahedron.svg",
+      "image_alt": "Truncated Icosahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "truncation",
+          "icosahedron",
+          "fullerene",
+          "buckyball",
+          "phi",
+          "pacioli"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/truncated-octahedron/index": {
+      "id": "solids/02-archimedean/truncated-octahedron/index",
+      "docname": "solids/02-archimedean/truncated-octahedron/index",
+      "type": "solid",
+      "title": "P-02.04 · Truncated Octahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-octahedron/",
+      "description": "Octahedron Abscisum · Field: \\mathbb{Q} · Symmetry: O_h (order 48) · Convex · Archimedes of Syracuse",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-octahedron/truncated-octahedron.svg",
+      "image_alt": "Truncated Octahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "truncation",
+          "octahedron",
+          "space-filling",
+          "permutohedron",
+          "pacioli"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/02-archimedean/truncated-tetrahedron/index": {
+      "id": "solids/02-archimedean/truncated-tetrahedron/index",
+      "docname": "solids/02-archimedean/truncated-tetrahedron/index",
+      "type": "solid",
+      "title": "P-02.01 · Truncated Tetrahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-tetrahedron/",
+      "description": "Tetrahedron Abscisum · Field: \\mathbb{Q} · Symmetry: T_d (order 24) · Convex · Archimedes of Syracuse",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/02-archimedean/truncated-tetrahedron/truncated-tetrahedron.svg",
+      "image_alt": "Truncated Tetrahedron",
+      "facets": {
+        "tags": [
+          "archimedean",
+          "truncation",
+          "tetrahedron",
+          "pacioli",
+          "semi-regular"
+        ],
+        "categories": [
+          "02-archimedean"
+        ]
+      }
+    },
+    "solids/03-catalan/index": {
+      "id": "solids/03-catalan/index",
+      "docname": "solids/03-catalan/index",
+      "type": "family",
+      "title": "P-03 · Catalan Duals & Rhombic Zonohedra",
+      "url": "https://geometor.github.io/polyhedra/solids/03-catalan/",
+      "description": "Face-Transitive Duals of Archimedean Solids · Space-Filling Rhombic Manifolds",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/03-catalan/rhombic-triacontahedron/rhombic-triacontahedron.svg",
+      "image_alt": "Rhombic Triacontahedron"
+    },
+    "solids/03-catalan/rhombic-dodecahedron/index": {
+      "id": "solids/03-catalan/rhombic-dodecahedron/index",
+      "docname": "solids/03-catalan/rhombic-dodecahedron/index",
+      "type": "solid",
+      "title": "P-03.01 · Rhombic Dodecahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/03-catalan/rhombic-dodecahedron/",
+      "description": "Dodecahedron Rhombicum · Field: \\mathbb{Q} · Symmetry: O_h (order 48) · Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/03-catalan/rhombic-dodecahedron/rhombic-dodecahedron.svg",
+      "image_alt": "Rhombic Dodecahedron",
+      "facets": {
+        "tags": [
+          "catalan",
+          "polar-dual",
+          "space-filling",
+          "rhombus",
+          "kepler"
+        ],
+        "categories": [
+          "03-catalan"
+        ]
+      }
+    },
+    "solids/03-catalan/rhombic-triacontahedron/index": {
+      "id": "solids/03-catalan/rhombic-triacontahedron/index",
+      "docname": "solids/03-catalan/rhombic-triacontahedron/index",
+      "type": "solid",
+      "title": "P-03.02 · Rhombic Triacontahedron",
+      "url": "https://geometor.github.io/polyhedra/solids/03-catalan/rhombic-triacontahedron/",
+      "description": "Triacontahedron Rhombicum · Field: \\mathbb{Q}(\\phi) · Symmetry: I_h (order 120) · Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/03-catalan/rhombic-triacontahedron/rhombic-triacontahedron.svg",
+      "image_alt": "Rhombic Triacontahedron",
+      "facets": {
+        "tags": [
+          "catalan",
+          "polar-dual",
+          "golden-ratio",
+          "zonohedron",
+          "kepler",
+          "phi"
+        ],
+        "categories": [
+          "03-catalan"
+        ]
+      }
+    },
+    "solids/04-elevated/cuboctahedron-elevatum/index": {
+      "id": "solids/04-elevated/cuboctahedron-elevatum/index",
+      "docname": "solids/04-elevated/cuboctahedron-elevatum/index",
+      "type": "solid",
+      "title": "P-04.06 · Cuboctahedron Elevatum",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/cuboctahedron-elevatum/",
+      "description": "Exahedron Abscisum Elevatum · Field: \\mathbb{Q} · Symmetry: O_h (order 48) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/cuboctahedron-elevatum/cuboctahedron-elevatum.svg",
+      "image_alt": "Cuboctahedron Elevatum",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "cuboctahedron",
+          "pacioli"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/04-elevated/dodecahedron-elevatum/index": {
+      "id": "solids/04-elevated/dodecahedron-elevatum/index",
+      "docname": "solids/04-elevated/dodecahedron-elevatum/index",
+      "type": "solid",
+      "title": "P-04.05 · Dodecahedron Elevatum",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/dodecahedron-elevatum/",
+      "description": "Dodecahedron Elevatum · Field: \\mathbb{Q}(\\sqrt{5 - \\sqrt{5}}) · Symmetry: I_h (order 120) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/dodecahedron-elevatum/dodecahedron-elevatum.svg",
+      "image_alt": "Dodecahedron Elevatum",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "dodecahedron",
+          "phi",
+          "pacioli",
+          "pentakis"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/04-elevated/hexahedron-elevatum/index": {
+      "id": "solids/04-elevated/hexahedron-elevatum/index",
+      "docname": "solids/04-elevated/hexahedron-elevatum/index",
+      "type": "solid",
+      "title": "P-04.02 · Hexahedron Elevatum",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/hexahedron-elevatum/",
+      "description": "Exahedron Elevatum · Field: \\mathbb{Q}(\\sqrt{2}) · Symmetry: O_h (order 48) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/hexahedron-elevatum/hexahedron-elevatum.svg",
+      "image_alt": "Hexahedron Elevatum",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "cube",
+          "pacioli",
+          "tetrakis"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/04-elevated/icosahedron-elevatum/index": {
+      "id": "solids/04-elevated/icosahedron-elevatum/index",
+      "docname": "solids/04-elevated/icosahedron-elevatum/index",
+      "type": "solid",
+      "title": "P-04.04 · Icosahedron Elevatum",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/icosahedron-elevatum/",
+      "description": "Icosahedron Elevatum · Field: \\mathbb{Q}(\\phi, \\sqrt{2}) · Symmetry: I_h (order 120) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/icosahedron-elevatum/icosahedron-elevatum.svg",
+      "image_alt": "Icosahedron Elevatum",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "icosahedron",
+          "phi",
+          "pacioli",
+          "triakis"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/04-elevated/icosidodecahedron-elevatum/index": {
+      "id": "solids/04-elevated/icosidodecahedron-elevatum/index",
+      "docname": "solids/04-elevated/icosidodecahedron-elevatum/index",
+      "type": "solid",
+      "title": "P-04.07 · Icosidodecahedron Elevatum",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/icosidodecahedron-elevatum/",
+      "description": "Dodecahedron Abscisum Elevatum · Field: \\mathbb{Q}(\\sqrt{5 - \\sqrt{5}}, \\sqrt{2}) · Symmetry: I_h (order 120) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/icosidodecahedron-elevatum/icosidodecahedron-elevatum.svg",
+      "image_alt": "Icosidodecahedron Elevatum",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "icosidodecahedron",
+          "pacioli",
+          "phi"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/04-elevated/index": {
+      "id": "solids/04-elevated/index",
+      "docname": "solids/04-elevated/index",
+      "type": "family",
+      "title": "P-04 · Elevated Solids (Corpora Elevata)",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/",
+      "description": "Renaissance Stellations of Plato and Archimedes by Luca Pacioli & Leonardo da Vinci",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/stella-octangula/stella-octangula.svg",
+      "image_alt": "Stella Octangula (Octahedron Elevatum)"
+    },
+    "solids/04-elevated/stella-octangula/index": {
+      "id": "solids/04-elevated/stella-octangula/index",
+      "docname": "solids/04-elevated/stella-octangula/index",
+      "type": "solid",
+      "title": "P-04.03 · Stella Octangula (Octahedron Elevatum)",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/stella-octangula/",
+      "description": "Octahedron Elevatum · Field: \\mathbb{Z} · Symmetry: O_h (order 48) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/stella-octangula/stella-octangula.svg",
+      "image_alt": "Stella Octangula (Octahedron Elevatum)",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "octahedron",
+          "stella-octangula",
+          "kepler",
+          "compound",
+          "pacioli"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/04-elevated/tetrahedron-elevatum/index": {
+      "id": "solids/04-elevated/tetrahedron-elevatum/index",
+      "docname": "solids/04-elevated/tetrahedron-elevatum/index",
+      "type": "solid",
+      "title": "P-04.01 · Tetrahedron Elevatum",
+      "url": "https://geometor.github.io/polyhedra/solids/04-elevated/tetrahedron-elevatum/",
+      "description": "Tetrahedron Elevatum · Field: \\mathbb{Q} · Symmetry: T_d (order 24) · Non-Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/04-elevated/tetrahedron-elevatum/tetrahedron-elevatum.svg",
+      "image_alt": "Tetrahedron Elevatum",
+      "facets": {
+        "tags": [
+          "elevated",
+          "stellation",
+          "tetrahedron",
+          "pacioli",
+          "triakis"
+        ],
+        "categories": [
+          "04-elevated"
+        ]
+      }
+    },
+    "solids/05-pyramids/golden-bipyramid/index": {
+      "id": "solids/05-pyramids/golden-bipyramid/index",
+      "docname": "solids/05-pyramids/golden-bipyramid/index",
+      "type": "solid",
+      "title": "P-05.03 · Golden Square Bipyramid",
+      "url": "https://geometor.github.io/polyhedra/solids/05-pyramids/golden-bipyramid/",
+      "description": "Bipyramis Aurea · Field: \\mathbb{Q}(\\sqrt{\\phi}) · Symmetry: D_{4h} (order 16) · Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/05-pyramids/golden-bipyramid/golden-bipyramid.svg",
+      "image_alt": "Golden Square Bipyramid",
+      "facets": {
+        "tags": [
+          "bipyramid",
+          "kepler",
+          "phi",
+          "golden-ratio",
+          "octahedral"
+        ],
+        "categories": [
+          "05-pyramids"
+        ]
+      }
+    },
+    "solids/05-pyramids/index": {
+      "id": "solids/05-pyramids/index",
+      "docname": "solids/05-pyramids/index",
+      "type": "family",
+      "title": "P-05 · Canonical Pyramids & Bipyramids",
+      "url": "https://geometor.github.io/polyhedra/solids/05-pyramids/",
+      "description": "Herodotus’s Golden Triangle · Egyptian Seked 14:11 · Kepler Harmonics & Johnson Caps",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/05-pyramids/kepler-pyramid/kepler-pyramid.svg",
+      "image_alt": "Kepler Golden Pyramid"
+    },
+    "solids/05-pyramids/kepler-pyramid/index": {
+      "id": "solids/05-pyramids/kepler-pyramid/index",
+      "docname": "solids/05-pyramids/kepler-pyramid/index",
+      "type": "solid",
+      "title": "P-05.01 · Kepler Golden Pyramid",
+      "url": "https://geometor.github.io/polyhedra/solids/05-pyramids/kepler-pyramid/",
+      "description": "Pyramis Aurea Kepleriana · Field: \\mathbb{Q}(\\sqrt{\\phi}) · Symmetry: C_{4v} (order 8) · Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/05-pyramids/kepler-pyramid/kepler-pyramid.svg",
+      "image_alt": "Kepler Golden Pyramid",
+      "facets": {
+        "tags": [
+          "pyramid",
+          "kepler",
+          "phi",
+          "golden-ratio",
+          "herodotus",
+          "giza"
+        ],
+        "categories": [
+          "05-pyramids"
+        ]
+      }
+    },
+    "solids/05-pyramids/pentagonal-pyramid/index": {
+      "id": "solids/05-pyramids/pentagonal-pyramid/index",
+      "docname": "solids/05-pyramids/pentagonal-pyramid/index",
+      "type": "solid",
+      "title": "P-05.04 · Regular Pentagonal Pyramid (Johnson J2)",
+      "url": "https://geometor.github.io/polyhedra/solids/05-pyramids/pentagonal-pyramid/",
+      "description": "Pyramis Laterata Penthagona (Johnson J2) · Field: \\mathbb{Q}(\\phi) · Symmetry: C_{5v} (order 10) · Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/05-pyramids/pentagonal-pyramid/pentagonal-pyramid.svg",
+      "image_alt": "Regular Pentagonal Pyramid (Johnson J2)",
+      "facets": {
+        "tags": [
+          "pyramid",
+          "johnson",
+          "j2",
+          "icosahedron-cap",
+          "phi",
+          "golden-ratio",
+          "euclid",
+          "pacioli"
+        ],
+        "categories": [
+          "05-pyramids"
+        ]
+      }
+    },
+    "solids/05-pyramids/seked-pyramid/index": {
+      "id": "solids/05-pyramids/seked-pyramid/index",
+      "docname": "solids/05-pyramids/seked-pyramid/index",
+      "type": "solid",
+      "title": "P-05.02 · Seked 14:11 Pyramid",
+      "url": "https://geometor.github.io/polyhedra/solids/05-pyramids/seked-pyramid/",
+      "description": "Pyramis Aegyptia Seked · Field: \\mathbb{Q} · Symmetry: C_{4v} (order 8) · Convex",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/05-pyramids/seked-pyramid/seked-pyramid.svg",
+      "image_alt": "Seked 14:11 Pyramid",
+      "facets": {
+        "tags": [
+          "pyramid",
+          "seked",
+          "egyptian",
+          "khufu",
+          "giza",
+          "rational"
+        ],
+        "categories": [
+          "05-pyramids"
+        ]
+      }
+    },
+    "solids/comparative_table": {
+      "id": "solids/comparative_table",
+      "docname": "solids/comparative_table",
+      "type": "section",
+      "title": "Master Comparative Ledger",
+      "url": "https://geometor.github.io/polyhedra/solids/comparative_table.html",
+      "description": "Exact Symbolic Ledger of All Twenty-Six Polyhedra in the GEOMETOR Canon",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image_alt": "Master Comparative Ledger"
+    },
+    "solids/index": {
+      "id": "solids/index",
+      "docname": "solids/index",
+      "type": "book",
+      "title": "Catalog of Polyhedra",
+      "url": "https://geometor.github.io/polyhedra/solids/",
+      "subtitle": "Twenty-Six Exact Symbolic Solids Across Five Geometric Families",
+      "description": "Twenty-Six Exact Symbolic Solids Across Five Geometric Families",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
+      "image": "https://geometor.github.io/polyhedra/solids/01-platonic/dodecahedron/dodecahedron.svg",
+      "image_alt": "Regular Dodecahedron"
+    }
+  },
+  "labels": {}
+}

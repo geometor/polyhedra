@@ -80,10 +80,3 @@ for _excl in ("modules/api/geometor/polyhedra/index.rst",):
         exclude_patterns.append(_excl)  # noqa: F405
 
 suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
-
-mathjax3_config = {
-    "tex": {
-        "inlineMath": [["\\(", "\\)"], ["$", "$"]],
-        "displayMath": [["\\[", "\\]"], ["$$", "$$"]],
-    }
-}

@@ -17,7 +17,7 @@
       "type": "article",
       "title": "Changelog",
       "url": "https://geometor.github.io/polyhedra/changelog.html",
-      "description": "Added universal Dual and Golden φ buttons across all 26 interactive data-solid 3D studios: - Dual (buildFaceCenterDual): Constructs the exact inscribed Face-Center Dual whose vertices are the centroids of every side (rendering depth-cued…",
+      "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
       "image_alt": "Changelog"

@@ -2,7 +2,7 @@
 :type: family
 :order: 3
 :title: P-03 · Catalan Duals & Rhombic Zonohedra
-:featured_image: solids/03-catalan/rhombic-triacontahedron/rhombic-triacontahedron.svg
+:card_image: solids/03-catalan/rhombic-triacontahedron/rhombic-triacontahedron.svg
 :featured_image_alt: Rhombic Triacontahedron
 :excerpt: Face-transitive polar duals of the quasi-regular Archimedean solids discovered by Johannes Kepler in Strena (1611) and Harmonices Mundi (1619).
 

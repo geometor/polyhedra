@@ -5,6 +5,8 @@
 :title: Catalog of Polyhedra
 :book_title: Catalog of Polyhedra
 :book_subtitle: Twenty-Six Exact Symbolic Solids Across Five Geometric Families
+:excerpt: Exact symbolic catalog of twenty-six canonical polyhedra across Platonic, Archimedean, Catalan, Elevated, and Pyramidal families with Rational Trigonometry dihedral spreads and unfolded nets.
+:card_image: solids/01-platonic/dodecahedron/dodecahedron.svg
 
 ====================
 Catalog of Polyhedra
@@ -16,7 +18,7 @@ Catalog of Polyhedra
 
    *No other figure can be constructed from equilateral and equiangular plane figures, except these five solids alone.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 18a (Porism)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 18a (Porism) <euclid:xiii.18>`
 
 .. epigraph::
 
@@ -33,7 +35,7 @@ The GEOMETOR catalog provides an exact symbolic registry of twenty-six canonical
 
 This catalog unites three historic geometric traditions:
 
-1. **The Classical Euclidean and Platonic Foundation**: Euclid's *Elements* Book XIII constructions of the five regular convex solids inside a given sphere (Propositions XIII.13–18).
+1. **The Classical Euclidean and Platonic Foundation**: :ref:`Euclid's Elements Book XIII <euclid:book-xiii>` constructions of the five regular convex solids inside a given sphere (:ref:`XIII.13 <euclid:xiii.13>`–:ref:`XIII.18 <euclid:xiii.18>`).
 2. **The Archimedean and Renaissance Synthesis**: Luca Pacioli's *De Divina Proportione* (Venice, 1509), illustrated by Leonardo da Vinci's sixty pearwood block woodcuts depicting both solid opaque forms (*Planum Solidum*) and hollow open-lattice beam frameworks (*Planum Vacuum*).
 3. **Modern Rational Trigonometry and Topological Manifolds**: Systematic replacement of transcendental angles and trigonometric functions with exact planar dihedral spreads :math:`s = \sin^2\theta \in \mathbb{Q}`, accompanied by the Vacuate Manifold Theorem establishing the hollow frame genus :math:`g = F - 1`.
 

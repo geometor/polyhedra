@@ -13,13 +13,13 @@
 P-01.02 · Hexahedron (Cube)
 ===========================
 
-*Exahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Euclid Elements XIII.15*
+*Exahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Convex ·* :ref:`Euclid Elements XIII.15 <euclid:xiii.15>`
 
 .. epigraph::
 
    *To construct a cube inside a given sphere and to prove that the square on the diameter of the sphere is three times the square on the side of the cube.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 15 (G-Index: ``G.595``)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 15 <euclid:xiii.15>` (G-Index: ``G.595``)
 
 .. enunciation::
 
@@ -90,7 +90,7 @@ Machine-Verified Symbolic Certificate
      - :math:`O_h` (order 48)
      - Full octahedral chiral and reflection group
    * - **Historical Canon**
-     - Euclid XIII.15 (``G.595``)
+     - :ref:`Euclid XIII.15 <euclid:xiii.15>` (``G.595``)
      - Pacioli *De Divina Proportione* Cap. XXII; Tabulae VII–VIII
 
 Exact Coordinate Representative Ledger & Algebraic Construction

@@ -2,7 +2,7 @@
 :type: family
 :order: 5
 :title: P-05 · Canonical Pyramids & Bipyramids
-:featured_image: solids/05-pyramids/kepler-pyramid/kepler-pyramid.svg
+:card_image: solids/05-pyramids/kepler-pyramid/kepler-pyramid.svg
 :featured_image_alt: Kepler Golden Pyramid
 :excerpt: Exact symbolic pyramid manifolds uniting the 1597 Kepler Golden Pyramid, Old Kingdom 14:11 Seked Great Pyramid, Golden Square Bipyramid, and Euclid XIII.16 Pentagonal Pyramid (J2).
 
@@ -22,7 +22,7 @@ P-05 · Canonical Pyramids & Bipyramids
 
 .. enunciation::
 
-   The **Pyramids and Bipyramids** comprise four foundational polyhedral manifolds bridging monumental architecture, circle quadrature, extreme and mean ratio, and equilateral Johnson caps. Anchored by the **Kepler Golden Pyramid** (1597), the Old Kingdom **Egyptian Seked 14:11 Pyramid** (c. 2560 BCE), the **Golden Square Bipyramid**, and the regular **Pentagonal Pyramid (Johnson J2)** of Euclid XIII.16, these solids demonstrate how exact Rational Trigonometry invariants govern pyramidal space.
+   The **Pyramids and Bipyramids** comprise four foundational polyhedral manifolds bridging monumental architecture, circle quadrature, extreme and mean ratio, and equilateral Johnson caps. Anchored by the **Kepler Golden Pyramid** (1597), the Old Kingdom **Egyptian Seked 14:11 Pyramid** (c. 2560 BCE), the **Golden Square Bipyramid**, and the regular **Pentagonal Pyramid (Johnson J2)** of :ref:`Euclid XIII.16 <euclid:xiii.16>`, these solids demonstrate how exact Rational Trigonometry invariants govern pyramidal space.
 
 .. picture:: /solids/05-pyramids/kepler-pyramid/kepler-pyramid.svg
    :alt: Kepler Golden Pyramid Hero Graphic
@@ -59,7 +59,7 @@ The Four Canonical Pyramids
    Formed by reflecting the Kepler Golden Pyramid across its square base, creating an 8-face octahedral double pyramid with :math:`D_{4h}` symmetry. It preserves Kepler's primary dihedral spread :math:`3\phi - 4` across all 12 edges.
 
 4. **The Regular Pentagonal Pyramid (Johnson J2, P-05.04)**:
-   The equilateral pentagonal pyramid comprising 1 regular pentagon and 5 equilateral triangles. Cataloged by **Norman Johnson** (1966) as solid :math:`J_2`, it is the 6-vertex cap severed from the regular icosahedron in Euclid *Elements* XIII.16. Its 6 vertices embed directly in :math:`\mathbb{Z}[\phi]` on the cutting plane :math:`y + \phi z = \phi`.
+   The equilateral pentagonal pyramid comprising 1 regular pentagon and 5 equilateral triangles. Cataloged by **Norman Johnson** (1966) as solid :math:`J_2`, it is the 6-vertex cap severed from the regular icosahedron in :ref:`Euclid Elements XIII.16 <euclid:xiii.16>`. Its 6 vertices embed directly in :math:`\mathbb{Z}[\phi]` on the cutting plane :math:`y + \phi z = \phi`.
 
 Canonical Pyramids in this Collection
 -------------------------------------

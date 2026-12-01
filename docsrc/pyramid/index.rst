@@ -5,6 +5,8 @@
 :title: Kepler, Squaring the Circle & the Great Pyramid
 :book_title: Kepler, Squaring the Circle & the Great Pyramid
 :book_subtitle: The 1597 Kepler Right Triangle · Circle Quadrature · Old Kingdom 14:11 Seked & Polyhedral Duality
+:excerpt: Exact algebraic analysis comparing Kepler's 1597 golden right triangle (1 : √φ : φ), Old Kingdom 14:11 seked geometry, and Archimedean circle quadrature on the Great Pyramid of Giza.
+:card_image: _static/svg/pyramid/kepler_pyramid_3d.svg
 
 ===============================================
 Kepler, Squaring the Circle & the Great Pyramid

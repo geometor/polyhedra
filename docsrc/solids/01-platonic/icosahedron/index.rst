@@ -13,13 +13,13 @@
 P-01.04 · Icosahedron
 =====================
 
-*Icosahedron · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Euclid Elements XIII.16*
+*Icosahedron · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex ·* :ref:`Euclid Elements XIII.16 <euclid:xiii.16>`
 
 .. epigraph::
 
    *To construct a regular icosahedron inside a given sphere and to prove that the side of the icosahedron is an irrational straight line called minor.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 16 (G-Index: ``G.597``)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 16 <euclid:xiii.16>` (G-Index: ``G.597``)
 
 .. enunciation::
 
@@ -90,7 +90,7 @@ Machine-Verified Symbolic Certificate
      - :math:`I_h` (order 120)
      - Full icosahedral chiral and reflection group
    * - **Historical Canon**
-     - Euclid XIII.16 (``G.597``)
+     - :ref:`Euclid XIII.16 <euclid:xiii.16>` (``G.597``)
      - Pacioli *De Divina Proportione* Cap. XXIIII; Tabulae XXI–XXII
 
 Exact Coordinate Representative Ledger & Algebraic Construction

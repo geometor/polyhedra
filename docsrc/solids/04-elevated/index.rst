@@ -2,7 +2,7 @@
 :type: family
 :order: 4
 :title: P-04 · Elevated Solids (Corpora Elevata)
-:featured_image: solids/04-elevated/stella-octangula/stella-octangula.svg
+:card_image: solids/04-elevated/stella-octangula/stella-octangula.svg
 :featured_image_alt: Stella Octangula (Octahedron Elevatum)
 :excerpt: Seven equilateral-pyramid stellations drawn by Leonardo da Vinci in De Divina Proportione (1509) and analyzed by Johannes Kepler (1619).
 

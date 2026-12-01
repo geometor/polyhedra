@@ -61,11 +61,11 @@ Machine-Verified Symbolic Certificate
    * - **Symmetry Group**
      - :math:`C_{5v}` (order 10)
    * - **Historical Literature**
-     - **Euclid**, Elements XIII.16; **Luca Pacioli** & **Leonardo da Vinci** (1509), Tabulae LI–LII; **Norman Johnson** (1966, J2)
+     - **Euclid**, :ref:`Elements XIII.16 <euclid:xiii.16>`; **Luca Pacioli** & **Leonardo da Vinci** (1509), Tabulae LI–LII; **Norman Johnson** (1966, J2)
 
 Exact Algebraic Coordinates & Geometric Proof
 ---------------------------------------------
-The **Regular Pentagonal Pyramid** is Norman Johnson's solid :math:`J_2`, forming the 6-vertex cap severed from the regular icosahedron in Euclid *Elements* XIII.16.
+The **Regular Pentagonal Pyramid** is Norman Johnson's solid :math:`J_2`, forming the 6-vertex cap severed from the regular icosahedron in :ref:`Euclid Elements XIII.16 <euclid:xiii.16>`.
 Its 6 vertices embed directly in :math:`\mathbb{Z}[\phi]` on the regular icosahedron:
 
 - **Apex**: :math:`(0, 1, \phi)`

@@ -20,7 +20,7 @@ Golden Rectangles of the Icosahedron
 
    *To construct an icosahedron within a sphere, and comprehend it by the surface of the sphere, like the preceding bodies; and to show that the side of the icosahedron is the irrational line called minor.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 16
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 16 <euclid:xiii.16>`
 
 .. enunciation::
 

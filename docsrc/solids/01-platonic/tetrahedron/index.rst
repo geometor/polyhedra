@@ -13,13 +13,13 @@
 P-01.01 · Tetrahedron
 =====================
 
-*Tetrahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`T_d` *(order 24) · Convex · Euclid Elements XIII.13*
+*Tetrahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`T_d` *(order 24) · Convex ·* :ref:`Euclid Elements XIII.13 <euclid:xiii.13>`
 
 .. epigraph::
 
    *To construct a regular tetrahedron inside a given sphere and to prove that the square on the diameter of the sphere is one and a half times the square on the side of the tetrahedron.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 13 (G-Index: ``G.592``)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 13 <euclid:xiii.13>` (G-Index: ``G.592``)
 
 .. enunciation::
 
@@ -90,7 +90,7 @@ Machine-Verified Symbolic Certificate
      - :math:`T_d` (order 24)
      - Full tetrahedral chiral and reflection group
    * - **Historical Canon**
-     - Euclid XIII.13 (``G.592``)
+     - :ref:`Euclid XIII.13 <euclid:xiii.13>` (``G.592``)
      - Pacioli *De Divina Proportione* Cap. XXI; Tabulae I–II
 
 Exact Coordinate Representative Ledger & Algebraic Construction

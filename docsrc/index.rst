@@ -23,7 +23,7 @@ Polyhedra
 Overview
 --------
 
-The mathematical catalog models three-dimensional constructive geometry, regular and semi-regular polyhedra, and spatial proportion in 100% exact symbolic algebra using SymPy, Rational Trigonometry dihedral spreads, and exact number fields. Within the interconnected `GEOMETOR <https://geometor.com/books/>`_ semantic digital archive, classical treatises—from Euclid's *Elements* Book XIII and Plato's *Timaeus* to Luca Pacioli's *De Divina Proportione* and Johannes Kepler's *Harmonices Mundi*—are liberated into 26 exact symbolic solids, interactive 3D HTML5 viewports, theme-adaptive vector diagrams, and Leonardo da Vinci woodcut folios speaking one shared geometric language.
+The mathematical catalog models three-dimensional constructive geometry, regular and semi-regular polyhedra, and spatial proportion in 100% exact symbolic algebra using SymPy, Rational Trigonometry dihedral spreads, and exact number fields. Within the interconnected `GEOMETOR <https://geometor.com/books/>`_ semantic digital archive, classical treatises—from :ref:`Euclid's Elements Book XIII <euclid:book-xiii>` and Plato's *Timaeus* to Luca Pacioli's *De Divina Proportione* and Johannes Kepler's *Harmonices Mundi*—are liberated into 26 exact symbolic solids, interactive 3D HTML5 viewports, theme-adaptive vector diagrams, and Leonardo da Vinci woodcut folios speaking one shared geometric language.
 
 Interactive 3D Polyhedra Explorer
 ---------------------------------

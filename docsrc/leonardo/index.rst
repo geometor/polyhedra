@@ -5,6 +5,8 @@
 :title: Leonardo da Vinci's Polyhedral Plates (1509)
 :book_title: Leonardo da Vinci's Polyhedral Plates (1509)
 :book_subtitle: The Sixty Woodcut Plates of Luca Pacioli's De Divina Proportione & Exact Corpora Vacua
+:excerpt: Archival catalog of Leonardo da Vinci's 1509 woodcut plates for Luca Pacioli's De Divina Proportione, pairing solid and hollow corpora vacua frameworks with exact symbolic 3D models.
+:card_image: _static/svg/platonic/dodecahedron_vacuum.svg
 
 =============================================
 Leonardo da Vinci's Polyhedral Plates (1509)

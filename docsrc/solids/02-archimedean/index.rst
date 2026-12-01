@@ -2,7 +2,7 @@
 :type: family
 :order: 2
 :title: P-02 · Archimedean & Abscisa Solids
-:featured_image: solids/02-archimedean/rhombicuboctahedron/rhombicuboctahedron.svg
+:card_image: solids/02-archimedean/rhombicuboctahedron/rhombicuboctahedron.svg
 :featured_image_alt: Rhombicuboctahedron (Vigintisex Basium)
 :excerpt: Eight uniform semi-regular truncations, midpoint rectifications, and Leonardo da Vinci's 26-base body modeled over Q, Q(sqrt(2)), and Q(phi).
 
@@ -68,95 +68,6 @@ Leonardo da Vinci's 26-Base Body: Vigintisex Basium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In Luca Pacioli's *De Divina Proportione* (Cap. LXI, Tabulae XXXV–XXXVI), Leonardo da Vinci celebrated the **Rhombicuboctahedron** under the name *Vigintisex Basium* (the 26-Base Body). Bounded by 18 squares (6 axial and 12 chamfer facets) and 8 equilateral octant triangles, it is modeled over :math:`\mathbb{Q}(\sqrt{2})` with 24 vertices and 48 edges of uniform quadrance 4.
-
-Comparative Synthesis Ledger
-----------------------------
-
-.. list-table::
-   :widths: 10 16 12 12 8 8 8 12 12
-   :header-rows: 1
-
-   * - ID
-     - Solid
-     - Latin Name
-     - Field
-     - :math:`V`
-     - :math:`E`
-     - :math:`F`
-     - Face Composition
-     - Dual Solid
-   * - ``P-02.01``
-     - :doc:`Truncated Tetrahedron <truncated-tetrahedron/index>`
-     - *Tetrahedron Abscisum*
-     - :math:`\mathbb{Q}`
-     - 12
-     - 18
-     - 8
-     - 4 triangles + 4 hexagons
-     - Triakis Tetrahedron
-   * - ``P-02.02``
-     - :doc:`Cuboctahedron <cuboctahedron/index>`
-     - *Exahedron Abscisum*
-     - :math:`\mathbb{Q}`
-     - 12
-     - 24
-     - 14
-     - 8 triangles + 6 squares
-     - :doc:`Rhombic Dodecahedron </solids/03-catalan/rhombic-dodecahedron/index>`
-   * - ``P-02.03``
-     - :doc:`Truncated Hexahedron <truncated-hexahedron/index>`
-     - *Exahedron Abscisum Octogonale*
-     - :math:`\mathbb{Q}(\sqrt{2})`
-     - 24
-     - 36
-     - 14
-     - 8 triangles + 6 octagons
-     - Triakis Octahedron
-   * - ``P-02.04``
-     - :doc:`Truncated Octahedron <truncated-octahedron/index>`
-     - *Octahedron Abscisum*
-     - :math:`\mathbb{Q}`
-     - 24
-     - 36
-     - 14
-     - 6 squares + 8 hexagons
-     - Tetrakis Hexahedron
-   * - ``P-02.05``
-     - :doc:`Rhombicuboctahedron <rhombicuboctahedron/index>`
-     - *Vigintisex Basium*
-     - :math:`\mathbb{Q}(\sqrt{2})`
-     - 24
-     - 48
-     - 26
-     - 8 triangles + 18 squares
-     - Deltoidal Icositetrahedron
-   * - ``P-02.06``
-     - :doc:`Icosidodecahedron <icosidodecahedron/index>`
-     - *Dodecahedron Abscisum*
-     - :math:`\mathbb{Q}(\phi)`
-     - 30
-     - 60
-     - 32
-     - 20 triangles + 12 pentagons
-     - :doc:`Rhombic Triacontahedron </solids/03-catalan/rhombic-triacontahedron/index>`
-   * - ``P-02.07``
-     - :doc:`Truncated Icosahedron <truncated-icosahedron/index>`
-     - *Icosahedron Abscisum*
-     - :math:`\mathbb{Q}(\phi)`
-     - 60
-     - 90
-     - 32
-     - 12 pentagons + 20 hexagons
-     - Pentakis Dodecahedron
-   * - ``P-02.08``
-     - :doc:`Truncated Dodecahedron <truncated-dodecahedron/index>`
-     - *Dodecahedron Abscisum Decagonale*
-     - :math:`\mathbb{Q}(\phi)`
-     - 60
-     - 90
-     - 32
-     - 20 triangles + 12 decagons
-     - Triakis Icosahedron
 
 .. picture:: /solids/02-archimedean/rhombicuboctahedron/rhombicuboctahedron.svg
 

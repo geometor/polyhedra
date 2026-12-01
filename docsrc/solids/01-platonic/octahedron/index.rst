@@ -13,13 +13,13 @@
 P-01.03 · Octahedron
 ====================
 
-*Octahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Convex · Euclid Elements XIII.14*
+*Octahedron · Field:* :math:`\mathbb{Z}` *· Symmetry:* :math:`O_h` *(order 48) · Convex ·* :ref:`Euclid Elements XIII.14 <euclid:xiii.14>`
 
 .. epigraph::
 
    *To construct a regular octahedron inside a given sphere and to prove that the square on the diameter of the sphere is double the square on the side of the octahedron.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 14 (G-Index: ``G.594``)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 14 <euclid:xiii.14>` (G-Index: ``G.594``)
 
 .. enunciation::
 
@@ -90,7 +90,7 @@ Machine-Verified Symbolic Certificate
      - :math:`O_h` (order 48)
      - Full octahedral chiral and reflection group
    * - **Historical Canon**
-     - Euclid XIII.14 (``G.594``)
+     - :ref:`Euclid XIII.14 <euclid:xiii.14>` (``G.594``)
      - Pacioli *De Divina Proportione* Cap. XXIII; Tabulae XV–XVI
 
 Exact Coordinate Representative Ledger & Algebraic Construction

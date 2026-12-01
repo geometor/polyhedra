@@ -12,7 +12,7 @@
 Five Inscribed Cubes in the Dodecahedron
 =========================================
 
-*Euclid XIII.17 Roof Construction, the Sixty Pentagonal Diagonals, and the* :math:`A_5` *Orbit*
+:ref:`Euclid XIII.17 <euclid:xiii.17>` *Roof Construction, the Sixty Pentagonal Diagonals, and the* :math:`A_5` *Orbit*
 
 .. epigraph::
 
@@ -20,11 +20,11 @@ Five Inscribed Cubes in the Dodecahedron
 
    *To construct a dodecahedron within a given sphere, and comprehend it by the surface of the sphere, like the preceding bodies; and to show that the side of the dodecahedron is the irrational line called an apotome.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 17
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 17 <euclid:xiii.17>`
 
 .. enunciation::
 
-   In *Elements* Book XIII, Proposition 17, Euclid demonstrates that the twenty vertices of the regular dodecahedron :math:`\{5, 3\}` can be constructed by erecting hipped roof wedges upon the six faces of a central inscribed cube. The sixty diagonals of the twelve pentagonal faces partition into five mutually disjoint sets of twelve edges, defining five inscribed regular cubes whose edge quadrance ratio to the dodecahedron edge is identically :math:`Q_{\text{cube}} / Q_{\text{dod}} = \phi^2`, permuted by the alternating group :math:`A_5`.
+   In :ref:`Elements Book XIII, Proposition 17 <euclid:xiii.17>`, Euclid demonstrates that the twenty vertices of the regular dodecahedron :math:`\{5, 3\}` can be constructed by erecting hipped roof wedges upon the six faces of a central inscribed cube. The sixty diagonals of the twelve pentagonal faces partition into five mutually disjoint sets of twelve edges, defining five inscribed regular cubes whose edge quadrance ratio to the dodecahedron edge is identically :math:`Q_{\text{cube}} / Q_{\text{dod}} = \phi^2`, permuted by the alternating group :math:`A_5`.
 
 Interactive 3D Codex
 --------------------
@@ -35,10 +35,10 @@ The interactive 3D model below displays the regular dodecahedron and its inscrib
 
    <div class="polyhedra-3d-mount" data-scene="dodeca_five_cubes"></div>
 
-Euclid's Hipped Roof Construction (Elements XIII.17)
-----------------------------------------------------
+Euclid's Hipped Roof Construction (:ref:`Elements XIII.17 <euclid:xiii.17>`)
+----------------------------------------------------------------------------
 
-In Proposition 17 of Book XIII, Euclid provides an extraordinary constructive proof of the regular dodecahedron: rather than constructing it from twelve isolated pentagons, he builds it upon a central **inscribed cube**.
+In :ref:`Proposition 17 of Book XIII <euclid:xiii.17>`, Euclid provides an extraordinary constructive proof of the regular dodecahedron: rather than constructing it from twelve isolated pentagons, he builds it upon a central **inscribed cube**.
 
 .. figure:: ../_static/svg/golden/dodeca_five_cubes.svg
    :align: center

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/polyhedra/golden/" />
-  <meta name="description" content="Exact Algebraic Embeddings of the Divine Proportion across Regular and Dual Solids" />
+  <meta name="description" content="Certified exact SymPy theorems over Q(φ) uncovering the golden ratio across Platonic solids, five inscribed cubes in the dodecahedron, Kepler’s rhombic triacontahedron, and George Odom’s…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="book" />
   <meta property="og:title" content="Golden Proportions in Polyhedra • GEOMETOR" />
-  <meta property="og:description" content="Exact Algebraic Embeddings of the Divine Proportion across Regular and Dual Solids" />
+  <meta property="og:description" content="Certified exact SymPy theorems over Q(φ) uncovering the golden ratio across Platonic solids, five inscribed cubes in the dodecahedron, Kepler’s rhombic triacontahedron, and George Odom’s…" />
   <meta property="og:url" content="https://geometor.github.io/polyhedra/golden/" />
   <meta property="og:image" content="https://geometor.github.io/polyhedra/_static/social/golden.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Polyhedra — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Golden Proportions in Polyhedra • GEOMETOR" />
-  <meta name="twitter:description" content="Exact Algebraic Embeddings of the Divine Proportion across Regular and Dual Solids" />
+  <meta name="twitter:description" content="Certified exact SymPy theorems over Q(φ) uncovering the golden ratio across Platonic solids, five inscribed cubes in the dodecahedron, Kepler’s rhombic triacontahedron, and George Odom’s…" />
   <meta name="twitter:image" content="https://geometor.github.io/polyhedra/_static/social/golden.png" />
   <meta name="twitter:image:alt" content="Polyhedra — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -127,72 +127,16 @@
         <p>The Platonic solids exhibit profound internal and mutual golden relationships:</p>
         <ol class="arabic simple">
         <li><p><strong>The Icosahedron’s Three Orthogonal Golden Rectangles</strong>:
-        The twelve vertices of the regular icosahedron form the vertices of three mutually perpendicular golden rectangles of aspect ratio <span class="math notranslate nohighlight">\(1 : \phi\)</span>. The diagonals of these rectangles intersect at the center of the solid and equal the circumdiameter of the icosahedron.</p></li>
+        In <span class="xref std std-ref">Elements XIII.16</span>, the twelve vertices of the regular icosahedron form the vertices of three mutually perpendicular golden rectangles of aspect ratio <span class="math notranslate nohighlight">\(1 : \phi\)</span>. The diagonals of these rectangles intersect at the center of the solid and equal the circumdiameter of the icosahedron.</p></li>
         <li><p><strong>Continuous Morphism from Octahedron to Icosahedron</strong>:
         Dividing the twelve edges of an octahedron of scale <span class="math notranslate nohighlight">\(\phi^2 = \phi + 1\)</span> in extreme and mean ratio (<span class="math notranslate nohighlight">\(1 : \phi\)</span>) generates the exact twelve vertices of the regular icosahedron. When the division parameter <span class="math notranslate nohighlight">\(\tau\)</span> varies from <span class="math notranslate nohighlight">\(1/2\)</span> to <span class="math notranslate nohighlight">\(\phi^{-1}\)</span>, the solid smoothly morphs from the Archimedean cuboctahedron into the Platonic icosahedron.</p></li>
         <li><p><strong>Euclid’s Compound of Five Inscribed Cubes</strong>:
-        In <em>Elements</em> Book XIII, Proposition 17, Euclid demonstrates that the twenty vertices of the regular dodecahedron contain the vertices of five distinct regular cubes. The sixty edges of these five cubes partition the sixty pentagonal face diagonals into five disjoint subsets. The ratio of the cube edge quadrance to the dodecahedron edge quadrance is exactly <span class="math notranslate nohighlight">\(\phi^2\)</span>.</p></li>
+        In <span class="xref std std-ref">Elements Book XIII, Proposition 17</span>, Euclid demonstrates that the twenty vertices of the regular dodecahedron contain the vertices of five distinct regular cubes. The sixty edges of these five cubes partition the sixty pentagonal face diagonals into five disjoint subsets. The ratio of the cube edge quadrance to the dodecahedron edge quadrance is exactly <span class="math notranslate nohighlight">\(\phi^2\)</span>.</p></li>
         <li><p><strong>Kepler’s Rhombic Triacontahedron</strong>:
         In <em>Strena Seu de Nive Sexangula</em> (1611), Johannes Kepler united the twenty vertices of the regular dodecahedron with the twelve vertices of its dual regular icosahedron to form the thirty-two vertices of the rhombic triacontahedron. Its thirty faces are congruent golden rhombi whose diagonal quadrance ratio is <span class="math notranslate nohighlight">\(\phi^2\)</span>.</p></li>
         <li><p><strong>Planar Sections and George Odom’s Theorem</strong>:
-        In 1983, George Odom discovered that extending the segment connecting two midpoints of an equilateral triangular face of a tetrahedron to its circumcircle divides the chord in the divine proportion. Similarly, the principal meridian of the icosahedron and the diagonal intersections of the regular pentagon exhibit exact algebraic golden sections.</p></li>
+        In 1983, George Odom discovered that extending the segment connecting two midpoints of an equilateral triangular face of a tetrahedron to its circumcircle divides the chord in the divine proportion. Similarly, the principal meridian of the icosahedron (<span class="xref std std-ref">Euclid XIII.16</span>) and the diagonal intersections of the regular pentagon (<span class="xref std std-ref">Euclid XIII.8</span>) exhibit exact algebraic golden sections.</p></li>
         </ol>
-        </section>
-        <section class="level-2" id="certified-golden-polyhedra-theorems">
-        <h2>Certified Golden Polyhedra Theorems<a class="headerlink" href="#certified-golden-polyhedra-theorems" title="Link to this heading">¶</a></h2>
-        <p>The <code class="docutils literal notranslate"><span class="pre">geometor.polyhedra.golden</span></code> module implements and algebraically certifies seven canonical golden theorems over <span class="math notranslate nohighlight">\(\mathbb{Q}(\phi)\)</span>:</p>
-        <table class="docutils align-default">
-        <colgroup>
-        <col style="width: 22.0%" />
-        <col style="width: 26.0%" />
-        <col style="width: 24.0%" />
-        <col style="width: 28.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>Theorem Slug</p></th>
-        <th class="head"><p>Title</p></th>
-        <th class="head"><p>Historical Source</p></th>
-        <th class="head"><p>Key Golden Identity</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">icosahedron_golden_rectangles</span></code></p></td>
-        <td><p>Golden Rectangles of the Icosahedron</p></td>
-        <td><p>Euclid XIII.16 · Pacioli Cap. XLIX</p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q_{\text{long}} / Q_{\text{short}} = \phi^2\)</span></p></td>
-        </tr>
-        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">octahedron_golden_icosahedron</span></code></p></td>
-        <td><p>Golden Division of Octahedral Edges</p></td>
-        <td><p>Pacioli <em>De Divina Proportione</em> · Jessen</p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q(A, B) / Q(G, B) = \phi^2\)</span></p></td>
-        </tr>
-        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">dodecahedron_five_cubes</span></code></p></td>
-        <td><p>Five Inscribed Cubes in the Dodecahedron</p></td>
-        <td><p>Euclid <em>Elements</em> XIII.17</p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q_{\text{cube}} / Q_{\text{dod}} = \phi^2\)</span></p></td>
-        </tr>
-        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">rhombic_triacontahedron_golden</span></code></p></td>
-        <td><p>Kepler’s Rhombic Triacontahedron</p></td>
-        <td><p>Kepler <em>Strena</em> (1611)</p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q_{\text{long}} / Q_{\text{short}} = \phi^2\)</span></p></td>
-        </tr>
-        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">odom_tetrahedron_section</span></code></p></td>
-        <td><p>George Odom’s Golden Construction</p></td>
-        <td><p>Odom (1983) · Plato <em>Timaeus</em></p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q(M_1, M_2) / Q(M_2, G_2) = \phi^2\)</span></p></td>
-        </tr>
-        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">icosahedron_meridian</span></code></p></td>
-        <td><p>Icosahedron Principal Meridian Section</p></td>
-        <td><p>Euclid XIII.16 · Pappus <em>Synagoge</em> VII</p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q_{\text{long}} / Q_{\text{short}} = \phi^2\)</span></p></td>
-        </tr>
-        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">pentagon_cross_section</span></code></p></td>
-        <td><p>Regular Pentagon &amp; Pentagram Sections</p></td>
-        <td><p>Euclid <em>Elements</em> XIII.8</p></td>
-        <td><p><span class="math notranslate nohighlight">\(Q_{\text{diag}} / Q_{\text{side}} = \phi^2\)</span></p></td>
-        </tr>
-        </tbody>
-        </table>
         </section>
         <section class="level-2" id="golden-polyhedra-theorems">
         <h2>Golden Polyhedra Theorems<a class="headerlink" href="#golden-polyhedra-theorems" title="Link to this heading">¶</a></h2>
@@ -440,7 +384,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p><em>Euclid XIII.17 Roof Construction, the Sixty Pentagonal Diagonals, and the</em> <span class="math notranslate nohighlight">\(A_5\)</span> <em>Orbit</em></p>
+                <p><span class="xref std std-ref">Euclid XIII.17</span> <em>Roof Construction, the Sixty Pentagonal Diagonals, and the</em> <span class="math notranslate nohighlight">\(A_5\)</span> <em>Orbit</em></p>
               </div>
             </section>
           </div>
@@ -734,9 +678,9 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../log/26.319-model3d_golden_codex.html">Model3D, Golden Proportions & Leonardo Codex (v0.2.0)</a></li>
         <li><a href="../log/26.319-polyhedra_collections.html">One Polyhedron Per Page & Collection Architecture (v0.4.0)</a></li>
         <li><a href="../log/26.319-great_pyramid_kepler.html">Kepler, Squaring the Circle & the Great Pyramid (v0.3.0)</a></li>
-        <li><a href="../log/26.319-model3d_golden_codex.html">Model3D, Golden Proportions & Leonardo Codex (v0.2.0)</a></li>
         <li><a href="../log/26.318-init_polyhedra.html">Initialize geometor-polyhedra</a></li>
       </ul>
     </aside>

@@ -2,7 +2,7 @@
 :type: family
 :order: 1
 :title: P-01 · The Five Platonic Solids
-:featured_image: solids/01-platonic/dodecahedron/dodecahedron.svg
+:card_image: solids/01-platonic/dodecahedron/dodecahedron.svg
 :featured_image_alt: Regular Dodecahedron
 :excerpt: The five regular convex polyhedra of Plato's Timaeus and Euclid's Elements Book XIII, modeled over Z and Q(phi) with pure rational dihedral spreads.
 
@@ -16,7 +16,7 @@ P-01 · The Five Platonic Solids
 
    *No other figure can be constructed from equilateral and equiangular plane figures, except these five solids alone.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 18a (Porism)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 18a (Porism) <euclid:xiii.18>`
 
 .. epigraph::
 
@@ -29,95 +29,15 @@ P-01 · The Five Platonic Solids
 Axiomatic Foundation & Euclidean Canon
 --------------------------------------
 
-In Book XIII of the *Elements*, Euclid constructs the five regular convex polyhedra inside a given sphere and proves in the celebrated Porism to Proposition XIII.18 that **no more than five regular convex solids can exist in Euclidean 3-space**:
+In :ref:`Book XIII <euclid:book-xiii>` of the :ref:`Elements <euclid:heath-edition>`, Euclid constructs the five regular convex polyhedra inside a given sphere and proves in the celebrated Porism to :ref:`Proposition XIII.18 <euclid:xiii.18>` that **no more than five regular convex solids can exist in Euclidean 3-space**:
 
-1. **Proposition XIII.13** (G-Index: ``G.592``): Construction of the regular **Tetrahedron** inside a sphere (:math:`D^2 = \frac{3}{2} S^2`).
-2. **Proposition XIII.14** (G-Index: ``G.594``): Construction of the regular **Octahedron** inside a sphere (:math:`D^2 = 2 S^2`).
-3. **Proposition XIII.15** (G-Index: ``G.595``): Construction of the regular **Hexahedron (Cube)** inside a sphere (:math:`D^2 = 3 S^2`).
-4. **Proposition XIII.16** (G-Index: ``G.597``): Construction of the regular **Icosahedron** inside a sphere (:math:`S = \text{minor}`).
-5. **Proposition XIII.17** (G-Index: ``G.600``): Construction of the regular **Dodecahedron** inside a sphere (:math:`S = \text{apotome}`).
+1. :ref:`Proposition XIII.13 <euclid:xiii.13>` (G-Index: ``G.592``): Construction of the regular **Tetrahedron** inside a sphere (:math:`D^2 = \frac{3}{2} S^2`).
+2. :ref:`Proposition XIII.14 <euclid:xiii.14>` (G-Index: ``G.594``): Construction of the regular **Octahedron** inside a sphere (:math:`D^2 = 2 S^2`).
+3. :ref:`Proposition XIII.15 <euclid:xiii.15>` (G-Index: ``G.595``): Construction of the regular **Hexahedron (Cube)** inside a sphere (:math:`D^2 = 3 S^2`).
+4. :ref:`Proposition XIII.16 <euclid:xiii.16>` (G-Index: ``G.597``): Construction of the regular **Icosahedron** inside a sphere (:math:`S = \text{minor}`).
+5. :ref:`Proposition XIII.17 <euclid:xiii.17>` (G-Index: ``G.600``): Construction of the regular **Dodecahedron** inside a sphere (:math:`S = \text{apotome}`).
 
 In the GEOMETOR formulation, these five solids are modeled with **zero floating-point numbers** over the rational integer ring :math:`\mathbb{Z}` and the golden algebraic field :math:`\mathbb{Q}(\phi)`, where :math:`\phi = \frac{1 + \sqrt{5}}{2}` satisfies the canonical quadratic minimal polynomial :math:`\phi^2 - \phi - 1 = 0`.
-
-Comparative Synthesis Ledger
-----------------------------
-
-.. list-table::
-   :widths: 14 10 12 10 8 6 6 6 10 12 10 12
-   :header-rows: 1
-
-   * - Solid
-     - Greek
-     - Latin
-     - Element
-     - :math:`\{p, q\}`
-     - :math:`V`
-     - :math:`E`
-     - :math:`F`
-     - Spread :math:`s`
-     - :math:`Q_{\text{in}} / Q_{\text{out}}`
-     - Dual
-     - Vacuum :math:`\chi, g`
-   * - :doc:`Tetrahedron <tetrahedron/index>`
-     - Τετράεδρον
-     - *Tetrahedron*
-     - **Fire**
-     - :math:`\{3, 3\}`
-     - 4
-     - 6
-     - 4
-     - :math:`8/9`
-     - :math:`1/9`
-     - Self-dual
-     - :math:`\chi = -4, g = 3`
-   * - :doc:`Hexahedron <hexahedron/index>`
-     - Ἑξάεδρον
-     - *Exahedron*
-     - **Earth**
-     - :math:`\{4, 3\}`
-     - 8
-     - 12
-     - 6
-     - :math:`1`
-     - :math:`1/3`
-     - Octahedron
-     - :math:`\chi = -8, g = 5`
-   * - :doc:`Octahedron <octahedron/index>`
-     - Ὀκτάεδρον
-     - *Octahedron*
-     - **Air**
-     - :math:`\{3, 4\}`
-     - 6
-     - 12
-     - 8
-     - :math:`8/9`
-     - :math:`1/3`
-     - Hexahedron
-     - :math:`\chi = -12, g = 7`
-   * - :doc:`Icosahedron <icosahedron/index>`
-     - Εἰκοσάεδρον
-     - *Icosahedron*
-     - **Water**
-     - :math:`\{3, 5\}`
-     - 12
-     - 30
-     - 20
-     - :math:`4/9`
-     - :math:`\frac{4\phi+3}{15}`
-     - Dodecahedron
-     - :math:`\chi = -36, g = 19`
-   * - :doc:`Dodecahedron <dodecahedron/index>`
-     - Δωδεκάεδρον
-     - *Dodecahedron*
-     - **Aether**
-     - :math:`\{5, 3\}`
-     - 20
-     - 30
-     - 12
-     - :math:`4/5`
-     - :math:`\frac{4\phi+3}{15}`
-     - Icosahedron
-     - :math:`\chi = -20, g = 11`
 
 3D Rational Trigonometry Dihedral Spread Proof
 ----------------------------------------------

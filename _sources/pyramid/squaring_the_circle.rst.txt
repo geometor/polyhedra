@@ -161,7 +161,7 @@ To square a unit circle (:math:`\text{Area} = \pi \approx \pi_{\phi}`), we seek 
 
    S^2 = \pi_{\phi} = \frac{4}{\sqrt{\phi}} \implies S = \frac{2}{\phi^{1/4}} = 2 \phi^{-1/4}
 
-Because :math:`\phi = \frac{1 + \sqrt{5}}{2}` is constructible, its fourth root :math:`\phi^{1/4}` is constructible by taking two successive Euclidean geometric means (Euclid VI.13)!
+Because :math:`\phi = \frac{1 + \sqrt{5}}{2}` is constructible, its fourth root :math:`\phi^{1/4}` is constructible by taking two successive Euclidean geometric means (:ref:`Euclid VI.13 <euclid:vi.13>`)!
 
 Evaluating :math:`S`:
 

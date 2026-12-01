@@ -48,7 +48,7 @@ Cosmology of the Quintessence & The Divine Proportion
 
 In Plato's *Timaeus* (55c), the dodecahedron is reserved for the entire cosmos: *"There remained a fifth construction, which God used for embroidering the constellations on the whole heaven."*
 
-Pacioli identifies the dodecahedron with the **Aether** or **Quintessence** (*Quinta Essentia*), because the golden ratio governs its pentagonal face diagonals in accordance with Euclid XIII.17. In exact coordinates over :math:`\mathbb{Q}(\phi)`, its 20 vertices comprise the 8 corners of the cube :math:`(\pm 1, \pm 1, \pm 1)` plus 12 golden roof vertices:
+Pacioli identifies the dodecahedron with the **Aether** or **Quintessence** (*Quinta Essentia*), because the golden ratio governs its pentagonal face diagonals in accordance with :ref:`Euclid XIII.17 <euclid:xiii.17>`. In exact coordinates over :math:`\mathbb{Q}(\phi)`, its 20 vertices comprise the 8 corners of the cube :math:`(\pm 1, \pm 1, \pm 1)` plus 12 golden roof vertices:
 
 .. math::
 

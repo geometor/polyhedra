@@ -31,8 +31,8 @@ Kepler's Two Treasures & the Quartic Field Extension
 
 In October 1597, Johannes Kepler wrote to his former astronomy professor at Tübingen, Michael Mästlin, proposing a singular right-angled triangle that synthesized what he termed the *Two Great Treasures of Geometry*:
 
-1. **The Theorem of Pythagoras** (Euclid *Elements* I.47): :math:`a^2 + b^2 = c^2`.
-2. **The Golden Section** (Euclid *Elements* II.11, VI.30): division of a line in extreme and mean ratio, :math:`1 + \phi = \phi^2`.
+1. **The Theorem of Pythagoras** (:ref:`Euclid Elements I.47 <euclid:i.47>`): :math:`a^2 + b^2 = c^2`.
+2. **The Golden Section** (:ref:`Euclid Elements II.11 <euclid:ii.11>`, :ref:`VI.30 <euclid:vi.30>`): division of a line in extreme and mean ratio, :math:`1 + \phi = \phi^2`.
 
 Kepler posed the question: *Can a right-angled triangle have its three sides in a continuous geometric progression?*
 
@@ -93,14 +93,14 @@ The Kepler triangle is strictly constructible with classical Euclidean straighte
    :align: center
    :alt: 2D Euclidean Construction of the Kepler Right Triangle
 
-   *Euclidean straightedge-and-compass construction of the Kepler Right Triangle: unit circle, golden swing circle* :math:`c_{EN}` *(Euclid II.11), Thales mean semicircle on* :math:`WP` *(Euclid VI.13), and altitude golden division on hypotenuse* :math:`AB`.
+   *Euclidean straightedge-and-compass construction of the Kepler Right Triangle: unit circle, golden swing circle* :math:`c_{EN}` (:ref:`Euclid II.11 <euclid:ii.11>`), *Thales mean semicircle on* :math:`WP` (:ref:`Euclid VI.13 <euclid:vi.13>`), *and altitude golden division on hypotenuse* :math:`AB`.
 
 The formal construction steps proceed as follows:
 
 1. **Unit Circle and Given Baseline**:
    Establish the origin :math:`O(0, 0)`, unit east point :math:`A(1, 0)`, west point :math:`W(-1, 0)`, and north point :math:`N(0, 1)`. Establish midpoint :math:`E(1/2, 0)`.
 
-2. **Euclid II.11 Golden Swing**:
+2. :ref:`Euclid II.11 <euclid:ii.11>` **Golden Swing**:
    Construct circle :math:`c(E, N)` centered at :math:`E` passing through :math:`N`. The quadrance from :math:`E` to :math:`N` is:
 
    .. math::
@@ -126,8 +126,8 @@ The formal construction steps proceed as follows:
 
       K\left(\frac{\phi - 1}{2}, 0\right) = K\left(\frac{1}{2\phi}, 0\right)
 
-4. **Thales Mean Semicircle (Euclid VI.13)**:
-   Construct circle :math:`c(K, P)` with diameter :math:`WP` and radius :math:`R = \frac{\phi^2}{2}`. By the classical intersecting chord theorem (Euclid VI.13), the perpendicular ordinate erected at :math:`O(0, 0)` satisfies:
+4. **Thales Mean Semicircle** (:ref:`Euclid VI.13 <euclid:vi.13>`):
+   Construct circle :math:`c(K, P)` with diameter :math:`WP` and radius :math:`R = \frac{\phi^2}{2}`. By the classical mean proportional theorem (:ref:`Euclid VI.13 <euclid:vi.13>`), the perpendicular ordinate erected at :math:`O(0, 0)` satisfies:
 
    .. math::
 

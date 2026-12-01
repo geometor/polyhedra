@@ -118,8 +118,8 @@
         <h2>Kepler’s Two Treasures &amp; the Quartic Field Extension<a class="headerlink" href="#kepler-s-two-treasures-the-quartic-field-extension" title="Link to this heading">¶</a></h2>
         <p>In October 1597, Johannes Kepler wrote to his former astronomy professor at Tübingen, Michael Mästlin, proposing a singular right-angled triangle that synthesized what he termed the <em>Two Great Treasures of Geometry</em>:</p>
         <ol class="arabic simple">
-        <li><p><strong>The Theorem of Pythagoras</strong> (Euclid <em>Elements</em> I.47): <span class="math notranslate nohighlight">\(a^2 + b^2 = c^2\)</span>.</p></li>
-        <li><p><strong>The Golden Section</strong> (Euclid <em>Elements</em> II.11, VI.30): division of a line in extreme and mean ratio, <span class="math notranslate nohighlight">\(1 + \phi = \phi^2\)</span>.</p></li>
+        <li><p><strong>The Theorem of Pythagoras</strong> (<span class="xref std std-ref">Euclid Elements I.47</span>): <span class="math notranslate nohighlight">\(a^2 + b^2 = c^2\)</span>.</p></li>
+        <li><p><strong>The Golden Section</strong> (<span class="xref std std-ref">Euclid Elements II.11</span>, <span class="xref std std-ref">VI.30</span>): division of a line in extreme and mean ratio, <span class="math notranslate nohighlight">\(1 + \phi = \phi^2\)</span>.</p></li>
         </ol>
         <p>Kepler posed the question: <em>Can a right-angled triangle have its three sides in a continuous geometric progression?</em></p>
         <p>Let the three sides of a right triangle be <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(ar\)</span>, and <span class="math notranslate nohighlight">\(ar^2\)</span> where <span class="math notranslate nohighlight">\(r &gt; 0\)</span> is the common geometric ratio. By the Pythagorean theorem:</p>
@@ -153,14 +153,14 @@
         <figure class="align-center" id="id1">
         <img alt="2D Euclidean Construction of the Kepler Right Triangle" src="../_images/kepler_triangle_2d.svg" />
         <figcaption>
-        <p><span class="caption-text"><em>Euclidean straightedge-and-compass construction of the Kepler Right Triangle: unit circle, golden swing circle</em> <span class="math notranslate nohighlight">\(c_{EN}\)</span> <em>(Euclid II.11), Thales mean semicircle on</em> <span class="math notranslate nohighlight">\(WP\)</span> <em>(Euclid VI.13), and altitude golden division on hypotenuse</em> <span class="math notranslate nohighlight">\(AB\)</span>.</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
+        <p><span class="caption-text"><em>Euclidean straightedge-and-compass construction of the Kepler Right Triangle: unit circle, golden swing circle</em> <span class="math notranslate nohighlight">\(c_{EN}\)</span> (<span class="xref std std-ref">Euclid II.11</span>), <em>Thales mean semicircle on</em> <span class="math notranslate nohighlight">\(WP\)</span> (<span class="xref std std-ref">Euclid VI.13</span>), <em>and altitude golden division on hypotenuse</em> <span class="math notranslate nohighlight">\(AB\)</span>.</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
         </figcaption>
         </figure>
         <p>The formal construction steps proceed as follows:</p>
         <ol class="arabic">
         <li><p><strong>Unit Circle and Given Baseline</strong>:
         Establish the origin <span class="math notranslate nohighlight">\(O(0, 0)\)</span>, unit east point <span class="math notranslate nohighlight">\(A(1, 0)\)</span>, west point <span class="math notranslate nohighlight">\(W(-1, 0)\)</span>, and north point <span class="math notranslate nohighlight">\(N(0, 1)\)</span>. Establish midpoint <span class="math notranslate nohighlight">\(E(1/2, 0)\)</span>.</p></li>
-        <li><p><strong>Euclid II.11 Golden Swing</strong>:
+        <li><p><span class="xref std std-ref">Euclid II.11</span> <strong>Golden Swing</strong>:
         Construct circle <span class="math notranslate nohighlight">\(c(E, N)\)</span> centered at <span class="math notranslate nohighlight">\(E\)</span> passing through <span class="math notranslate nohighlight">\(N\)</span>. The quadrance from <span class="math notranslate nohighlight">\(E\)</span> to <span class="math notranslate nohighlight">\(N\)</span> is:</p>
         <div class="math notranslate nohighlight">
         \[Q(E, N) = \left(\frac{1}{2}\right)^2 + 1^2 = \frac{1}{4} + 1 = \frac{5}{4} \implies |EN| = \frac{\sqrt{5}}{2}\]</div>
@@ -176,8 +176,8 @@
         <div class="math notranslate nohighlight">
         \[K\left(\frac{\phi - 1}{2}, 0\right) = K\left(\frac{1}{2\phi}, 0\right)\]</div>
         </li>
-        <li><p><strong>Thales Mean Semicircle (Euclid VI.13)</strong>:
-        Construct circle <span class="math notranslate nohighlight">\(c(K, P)\)</span> with diameter <span class="math notranslate nohighlight">\(WP\)</span> and radius <span class="math notranslate nohighlight">\(R = \frac{\phi^2}{2}\)</span>. By the classical intersecting chord theorem (Euclid VI.13), the perpendicular ordinate erected at <span class="math notranslate nohighlight">\(O(0, 0)\)</span> satisfies:</p>
+        <li><p><strong>Thales Mean Semicircle</strong> (<span class="xref std std-ref">Euclid VI.13</span>):
+        Construct circle <span class="math notranslate nohighlight">\(c(K, P)\)</span> with diameter <span class="math notranslate nohighlight">\(WP\)</span> and radius <span class="math notranslate nohighlight">\(R = \frac{\phi^2}{2}\)</span>. By the classical mean proportional theorem (<span class="xref std std-ref">Euclid VI.13</span>), the perpendicular ordinate erected at <span class="math notranslate nohighlight">\(O(0, 0)\)</span> satisfies:</p>
         <div class="math notranslate nohighlight">
         \[|OB|^2 = |WO| \cdot |OP| = 1 \cdot \phi = \phi \implies |OB| = \sqrt{\phi}\]</div>
         <p>Circle <span class="math notranslate nohighlight">\(c(K, P)\)</span> intersects the positive vertical axis at vertex <span class="math notranslate nohighlight">\(B(0, \sqrt{\phi})\)</span>.</p>
@@ -403,9 +403,9 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../log/26.319-model3d_golden_codex.html">Model3D, Golden Proportions & Leonardo Codex (v0.2.0)</a></li>
         <li><a href="../log/26.319-polyhedra_collections.html">One Polyhedron Per Page & Collection Architecture (v0.4.0)</a></li>
         <li><a href="../log/26.319-great_pyramid_kepler.html">Kepler, Squaring the Circle & the Great Pyramid (v0.3.0)</a></li>
-        <li><a href="../log/26.319-model3d_golden_codex.html">Model3D, Golden Proportions & Leonardo Codex (v0.2.0)</a></li>
         <li><a href="../log/26.318-init_polyhedra.html">Initialize geometor-polyhedra</a></li>
       </ul>
     </aside>

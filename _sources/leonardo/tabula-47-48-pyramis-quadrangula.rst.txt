@@ -46,7 +46,7 @@ The Paired Folios: Solidum and Vacuum
 Euclidean Architecture & Monumental Form
 ----------------------------------------
 
-In Euclid's *Elements* Book XI, the pyramid is defined as a solid figure contained by planes that are constructed from one plane to one point. Across architectural history, the square pyramid is the archetype of monumental geometry, seen in the Old Kingdom Great Pyramid of Giza and in Renaissance obelisk finials.
+In :ref:`Euclid's Elements Book XI <euclid:xi.def.12>`, the pyramid is defined as a solid figure contained by planes that are constructed from one plane to one point. Across architectural history, the square pyramid is the archetype of monumental geometry, seen in the Old Kingdom Great Pyramid of Giza and in Renaissance obelisk finials.
 
 In Tabula XLVII, Leonardo positions the pyramid so that two lateral triangular faces and the square base are visible, with the apex pointing upward and the shading indicating directional sunlight from the upper left.
 

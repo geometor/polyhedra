@@ -5,6 +5,8 @@
 :title: 3D Symbolic Infrastructure & Multi-Engine Pipeline
 :book_title: 3D Symbolic Infrastructure & Multi-Engine Pipeline
 :book_subtitle: Exact Symbolic 3D Modeling, Conway/Pacioli Operators, and Multi-Target Export Architecture
+:excerpt: Zero-float symbolic 3D polyhedral engine in SymPy driving publication SVGs, interactive HTML5 canvas viewports, unfolded nets, IngeTrazo CAD assemblies, and Blender 5.x renders.
+:card_image: _static/svg/platonic/icosahedron_net.svg
 
 ==================================================
 3D Symbolic Infrastructure & Multi-Engine Pipeline

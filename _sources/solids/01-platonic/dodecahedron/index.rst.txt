@@ -13,13 +13,13 @@
 P-01.05 · Dodecahedron
 ======================
 
-*Dodecahedron · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex · Euclid Elements XIII.17*
+*Dodecahedron · Field:* :math:`\mathbb{Q}(\phi)` *· Symmetry:* :math:`I_h` *(order 120) · Convex ·* :ref:`Euclid Elements XIII.17 <euclid:xiii.17>`
 
 .. epigraph::
 
    *To construct a regular dodecahedron inside a given sphere and to prove that the side of the dodecahedron is an irrational straight line called an apotome.*
 
-   — **Euclid of Alexandria**, *Elements* Book XIII, Proposition 17 (G-Index: ``G.600``)
+   — **Euclid of Alexandria**, :ref:`Elements Book XIII, Proposition 17 <euclid:xiii.17>` (G-Index: ``G.600``)
 
 .. epigraph::
 
@@ -96,7 +96,7 @@ Machine-Verified Symbolic Certificate
      - :math:`I_h` (order 120)
      - Full icosahedral chiral and reflection group
    * - **Historical Canon**
-     - Euclid XIII.17 (``G.600``)
+     - :ref:`Euclid XIII.17 <euclid:xiii.17>` (``G.600``)
      - Pacioli *De Divina Proportione* Cap. XXV; Tabulae XXVII–XXVIII
 
 Exact Coordinate Representative Ledger & Algebraic Construction

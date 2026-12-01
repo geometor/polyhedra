@@ -18,7 +18,7 @@
       "title": "Changelog",
       "url": "https://geometor.github.io/polyhedra/changelog.html",
       "kicker": "GEOMETOR • polyhedra",
-      "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
+      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
       "image_alt": "Changelog"
@@ -82,11 +82,11 @@
       "url": "https://geometor.github.io/polyhedra/golden/",
       "subtitle": "Exact Symbolic Geometry · Divine Proportion Invariants · Keplerian Compounds",
       "kicker": "GEOMETOR • polyhedra",
-      "description": "Exact Algebraic Embeddings of the Divine Proportion across Regular and Dual Solids",
-      "description_source": "fallback",
+      "description": "Certified exact SymPy theorems over Q(φ) uncovering the golden ratio across Platonic solids, five inscribed cubes in the dodecahedron, Kepler’s rhombic triacontahedron, and George Odom’s tetrahedron section.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
-      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/icosa_golden_rects.svg",
-      "image_alt": "Three Mutually Orthogonal Golden Rectangles in the Icosahedron"
+      "image": "https://geometor.github.io/polyhedra/_static/svg/golden/dodeca_five_cubes.svg",
+      "image_alt": "Golden Proportions in Polyhedra"
     },
     "golden/octahedron_icosahedron": {
       "id": "golden/octahedron_icosahedron",
@@ -185,11 +185,11 @@
       "url": "https://geometor.github.io/polyhedra/leonardo/",
       "subtitle": "The Sixty Woodcut Plates of Luca Pacioli’s De Divina Proportione & Exact Corpora Vacua",
       "kicker": "GEOMETOR • polyhedra",
-      "description": "The Sixty Woodcut Plates of Luca Pacioli’s De Divina Proportione",
-      "description_source": "fallback",
+      "description": "Archival catalog of Leonardo da Vinci’s 1509 woodcut plates for Luca Pacioli’s De Divina Proportione, pairing solid and hollow corpora vacua frameworks with exact symbolic 3D models.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
-      "image": "https://geometor.github.io/polyhedra/_images/0187.g1.png",
-      "image_alt": "Leonardo da Vinci Tabula I Folio 0187 - Tetrahedron Planum Solidum"
+      "image": "https://geometor.github.io/polyhedra/_static/svg/platonic/dodecahedron_vacuum.svg",
+      "image_alt": "Leonardo da Vinci’s Polyhedral Plates (1509)"
     },
     "leonardo/tabula-01-02-tetrahedron": {
       "id": "leonardo/tabula-01-02-tetrahedron",
@@ -997,11 +997,11 @@
       "url": "https://geometor.github.io/polyhedra/pipeline/",
       "subtitle": "Exact Symbolic 3D Modeling, Conway/Pacioli Operators, and Multi-Target Export Architecture",
       "kicker": "GEOMETOR • polyhedra",
-      "description": "Exact Symbolic 3D Modeling, Conway/Pacioli Operators, and Multi-Target Export Architecture",
-      "description_source": "fallback",
+      "description": "Zero-float symbolic 3D polyhedral engine in SymPy driving publication SVGs, interactive HTML5 canvas viewports, unfolded nets, IngeTrazo CAD assemblies, and Blender 5.x renders.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
-      "image": "https://geometor.github.io/polyhedra/_static/svg/platonic/octahedron_net.svg",
-      "image_alt": "Unfolded 2D Net of Regular Octahedron"
+      "image": "https://geometor.github.io/polyhedra/_static/svg/platonic/icosahedron_net.svg",
+      "image_alt": "3D Symbolic Infrastructure & Multi-Engine Pipeline"
     },
     "pyramid/index": {
       "id": "pyramid/index",
@@ -1011,11 +1011,11 @@
       "url": "https://geometor.github.io/polyhedra/pyramid/",
       "subtitle": "The 1597 Kepler Right Triangle · Circle Quadrature · Old Kingdom 14:11 Seked & Polyhedral Duality",
       "kicker": "GEOMETOR • polyhedra",
-      "description": "The 1597 Kepler Right Triangle · Circle Quadrature · Old Kingdom 14:11 Seked & Polyhedral Duality",
-      "description_source": "fallback",
+      "description": "Exact algebraic analysis comparing Kepler’s 1597 golden right triangle (1 : √φ : φ), Old Kingdom 14:11 seked geometry, and Archimedean circle quadrature on the Great Pyramid of Giza.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
       "image": "https://geometor.github.io/polyhedra/_static/svg/pyramid/kepler_pyramid_3d.svg",
-      "image_alt": "Kepler Golden Pyramid 3D Elemental Projection"
+      "image_alt": "Kepler, Squaring the Circle & the Great Pyramid"
     },
     "pyramid/kepler_triangle": {
       "id": "pyramid/kepler_triangle",
@@ -1856,11 +1856,11 @@
       "url": "https://geometor.github.io/polyhedra/solids/",
       "subtitle": "Twenty-Six Exact Symbolic Solids Across Five Geometric Families",
       "kicker": "GEOMETOR • polyhedra",
-      "description": "Twenty-Six Exact Symbolic Solids Across Five Geometric Families",
-      "description_source": "fallback",
+      "description": "Exact symbolic catalog of twenty-six canonical polyhedra across Platonic, Archimedean, Catalan, Elevated, and Pyramidal families with Rational Trigonometry dihedral spreads and unfolded nets.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/polyhedra/_static/medallion.svg",
       "image": "https://geometor.github.io/polyhedra/solids/01-platonic/dodecahedron/dodecahedron.svg",
-      "image_alt": "Regular Dodecahedron"
+      "image_alt": "Catalog of Polyhedra"
     }
   },
   "labels": {}

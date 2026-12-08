@@ -288,7 +288,7 @@ The pipeline exports both standard **Wavefront CAD files** (``.obj`` and compani
        Path("demos/exports/build_ingetrazo_polyhedra.py"),
    )
 
-IngeTrazo CAD scripts can be executed directly inside the user's live parametric CAD session using the **IngeTrazo MCP Server** (``call_mcp_tool(ServerName="ingetrazo", ToolName="run_python", ...)``), allowing agents to construct, inspect, and screenshot polyhedral CAD models programmatically.
+IngeTrazo CAD scripts can be executed directly inside a live parametric CAD session via the **IngeTrazo MCP Bridge**, allowing interactive inspection, layer isolation, and orthographic rendering of exact polyhedral assemblies.
 
 Target 4: Blender 5.x Studio Renderer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

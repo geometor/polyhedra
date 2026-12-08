@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=9830ded9" />
@@ -119,6 +119,7 @@
         <p>Every spatial entity in <code class="docutils literal notranslate"><span class="pre">geometor.polyhedra.model3d</span></code> is grounded in SymPy symbolic expressions (<span class="math notranslate nohighlight">\(\mathbb{Z}\)</span>, <span class="math notranslate nohighlight">\(\mathbb{Q}\)</span>, <span class="math notranslate nohighlight">\(\mathbb{Q}(\phi)\)</span>, <span class="math notranslate nohighlight">\(\mathbb{Q}(\sqrt{d})\)</span>). The module enforces a <strong>strict zero-float contract</strong>: passing Python <code class="docutils literal notranslate"><span class="pre">float</span></code> or <code class="docutils literal notranslate"><span class="pre">sympy.Float</span></code> values immediately raises a <code class="docutils literal notranslate"><span class="pre">TypeError</span></code>.</p>
         <section class="level-3" id="spatial-primitives-primitives-py">
         <h3>Spatial Primitives (<code class="docutils literal notranslate"><span class="pre">primitives.py</span></code>)<a class="headerlink" href="#spatial-primitives-primitives-py" title="Link to this heading">¶</a></h3>
+        <div class="table-wrap docutils container">
         <table class="docutils align-default">
         <colgroup>
         <col style="width: 22.0%" />
@@ -158,6 +159,7 @@
         </tr>
         </tbody>
         </table>
+        </div>
         </section>
         <section class="level-3" id="the-solid3d-manifold-data-model">
         <h3>The Solid3D Manifold Data Model<a class="headerlink" href="#the-solid3d-manifold-data-model" title="Link to this heading">¶</a></h3>
@@ -279,6 +281,7 @@
         <section class="level-1" id="iv-the-multi-engine-export-pipeline">
         <h1>IV. The Multi-Engine Export Pipeline<a class="headerlink" href="#iv-the-multi-engine-export-pipeline" title="Link to this heading">¶</a></h1>
         <p>A single exact <code class="docutils literal notranslate"><span class="pre">Solid3D</span></code> model drives four independent downstream rendering targets:</p>
+        <div class="table-wrap docutils container">
         <table class="docutils align-default">
         <colgroup>
         <col style="width: 20.0%" />
@@ -316,6 +319,7 @@
         </tr>
         </tbody>
         </table>
+        </div>
         <section class="level-3" id="target-1-publication-grade-2d-svgs-render-svg3d">
         <h3>Target 1: Publication-Grade 2D SVGs (<code class="docutils literal notranslate"><span class="pre">render.svg3d</span></code>)<a class="headerlink" href="#target-1-publication-grade-2d-svgs-render-svg3d" title="Link to this heading">¶</a></h3>
         <p>The <code class="docutils literal notranslate"><span class="pre">render_solid_svg</span></code> engine projects 3D solids onto 2D vector viewports using perspective transformation, painter’s depth sorting, directional light intensity calculations, and semantic styling:</p>
@@ -364,7 +368,7 @@
         <span class="p">)</span>
         </pre></div>
         </div>
-        <p>IngeTrazo CAD scripts can be executed directly inside the user’s live parametric CAD session using the <strong>IngeTrazo MCP Server</strong> (<code class="docutils literal notranslate"><span class="pre">call_mcp_tool(ServerName=&quot;ingetrazo&quot;,</span> <span class="pre">ToolName=&quot;run_python&quot;,</span> <span class="pre">...)</span></code>), allowing agents to construct, inspect, and screenshot polyhedral CAD models programmatically.</p>
+        <p>IngeTrazo CAD scripts can be executed directly inside a live parametric CAD session via the <strong>IngeTrazo MCP Bridge</strong>, allowing interactive inspection, layer isolation, and orthographic rendering of exact polyhedral assemblies.</p>
         </section>
         <section class="level-3" id="target-4-blender-5-x-studio-renderer">
         <h3>Target 4: Blender 5.x Studio Renderer<a class="headerlink" href="#target-4-blender-5-x-studio-renderer" title="Link to this heading">¶</a></h3>
@@ -435,9 +439,9 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
-        <li><a href="../log/26.319-model3d_golden_codex.html">Model3D, Golden Proportions & Leonardo Codex (v0.2.0)</a></li>
         <li><a href="../log/26.319-polyhedra_collections.html">One Polyhedron Per Page & Collection Architecture (v0.4.0)</a></li>
         <li><a href="../log/26.319-great_pyramid_kepler.html">Kepler, Squaring the Circle & the Great Pyramid (v0.3.0)</a></li>
+        <li><a href="../log/26.319-model3d_golden_codex.html">Model3D, Golden Proportions & Leonardo Codex (v0.2.0)</a></li>
         <li><a href="../log/26.318-init_polyhedra.html">Initialize geometor-polyhedra</a></li>
       </ul>
     </aside>
@@ -609,6 +613,7 @@
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
